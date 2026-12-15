@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 
 def main():
     cells = [
-        nbf.v4.new_markdown_cell("# more-itertools 开源项目研究过程\n\n从数据来源、统计口径到实际迭代器行为，按完整研究过程检查结果。此笔记使用项目缓存，不在打开时自动访问网络。"),
+        nbf.v4.new_markdown_cell("# more-itertools 开源项目研究过程\n\n本笔记记录数据查询、源码结构、迭代器行为和契约实验，使用项目保存的数据缓存。"),
         nbf.v4.new_code_cell('''from pathlib import Path
 import sys, json, sqlite3
 import pandas as pd
@@ -22,22 +22,22 @@ from osslab.common import read_json
 from osslab.experiments import load_target
 target = load_target()
 cfg = read_json(root / "config.json")
-print("固定源码:", cfg["source_commit"])
+print("源码版本记录: config.json")
 print("版本字符串:", target.__version__)'''),
-        nbf.v4.new_markdown_cell("## 1 原始数据与统计边界\n\nGit 使用固定提交的祖先历史；社区条目按最近创建时间取样。两个范围不能混为全量历史。"),
+        nbf.v4.new_markdown_cell("## 1 数据范围\n\nGit 数据包含研究版本的祖先历史，社区条目按创建时间倒序取样。"),
         nbf.v4.new_code_cell('''stats = read_json(root / "reports/statistics.json")
 print("提交数:", stats["commit_count"], "作者邮箱身份数:", stats["author_count"])
 print("Git 时间:", stats["date_start"], "至", stats["date_end"])
 print("社区样本:", stats["sample"])
 pd.DataFrame(stats["top_authors"]).head(8)'''),
-        nbf.v4.new_markdown_cell("## 2 从 SQLite 查询到表格\n\n作者提交次数不等同贡献质量。所有 SQL 值参数化；真实数据库是 data/analysis.sqlite。"),
+        nbf.v4.new_markdown_cell("## 2 从 SQLite 查询到表格\n\n按邮箱身份汇总提交数，查询采用参数化 SQL，数据来自 data/analysis.sqlite。"),
         nbf.v4.new_code_cell('''with sqlite3.connect(root / "data/analysis.sqlite") as conn:
     authors = pd.read_sql_query("SELECT author, count(*) AS commits FROM commits GROUP BY author_email ORDER BY commits DESC LIMIT 8", conn)
 authors'''),
-        nbf.v4.new_markdown_cell("## 3 静态阅读定位\n\n函数决策点为透明的语法近似；嵌套函数单独计数。先定位，再打开固定源码解释执行过程。"),
+        nbf.v4.new_markdown_cell("## 3 静态阅读定位\n\nAST 提取函数位置、物理行数和语法决策点，嵌套函数单独计数。"),
         nbf.v4.new_code_cell('''source = read_json(root / "reports/static_analysis.json")
 pd.DataFrame([{k:r[k] for k in ["name","line","physical_lines","decision_estimate"]} for r in source["functions"] if r["name"] in ["chunked","windowed","one","only","divide"]])'''),
-        nbf.v4.new_markdown_cell("## 4 小输入观察真实行为\n\n先预测分组、窗口与缓存，再运行观察。peek 会预读到缓存，但不能使后续遍历丢失该元素。"),
+        nbf.v4.new_markdown_cell("## 4 小输入观察真实行为\n\n分别观察分组、窗口和缓存。peek 将下一项放入缓存，随后由 next 取出。"),
         nbf.v4.new_code_cell('''print("分组:", list(target.chunked([1,2,3,4,5], 2)))
 print("窗口:", list(target.windowed([1,2,3,4,5], 3)))
 p = target.peekable([10,20,30])
@@ -45,14 +45,14 @@ print("创建后:", list(p._cache))
 print("peek:", p.peek(), "缓存:", list(p._cache))
 print("next:", next(p), "缓存:", list(p._cache))
 print("剩余:", list(p))'''),
-        nbf.v4.new_markdown_cell("## 5 历史修复前后对照\n\n这里展示已知历史问题，不是新发现的漏洞。完整代码与修复补丁在 experiments.py 和 evidence/。"),
+        nbf.v4.new_markdown_cell("## 5 历史修复前后对照\n\n对照上游两项历史修复的实际行为，实验代码和修复补丁分别保存在 experiments.py 与 evidence/。"),
         nbf.v4.new_code_cell('''cases = read_json(root / "reports/historical_cases.json")
 for case in cases:
     print(case["url"])
     print("修复前:", case["before"])
     print("修复后:", case["after"])
     print("复现:", case["reproduced"])'''),
-        nbf.v4.new_markdown_cell("## 6 契约与错误反例\n\nwrong_chunk_count 是人为注入的错误公式，不属于上游库。它在不能整除时漏掉最后一组。CrossHair 完整输出另存于 reports/symbolic_results.json。"),
+        nbf.v4.new_markdown_cell("## 6 契约与错误反例\n\n我设置 wrong_chunk_count 作为错误公式对照：向下取整会在不能整除时漏掉最后一组。CrossHair 输出保存在 reports/symbolic_results.json。"),
         nbf.v4.new_code_cell('''from osslab.contracts import chunk_count, wrong_chunk_count, checked_chunked
 print("正确分组数:", chunk_count(3,2))
 print("真实库适配:", checked_chunked([1,2,3],2))
@@ -60,7 +60,7 @@ try:
     wrong_chunk_count(3,2)
 except Exception as error:
     print(type(error).__name__, str(error))'''),
-        nbf.v4.new_markdown_cell("## 7 验证与局限\n\n工程测试、选定函数实验和整个库的覆盖率口径要分清。没有失败不能证明全部输入正确。"),
+        nbf.v4.new_markdown_cell("## 7 测试结果\n\n分别汇总工程测试、函数行为检查及对应覆盖率。"),
         nbf.v4.new_code_cell('''validation = read_json(root / "reports/validation.json")
 print(json.dumps(validation, ensure_ascii=False, indent=2))
 print("完整报告:", root / "reports/final_report.html")''')]

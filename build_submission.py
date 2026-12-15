@@ -14,7 +14,7 @@ def main():
     if not all((ROOT / path).is_file() for path in required):
         raise FileNotFoundError("交付文件不完整")
     destination = ROOT.parent / "more-itertools-完整大作业.zip"
-    folders = {"osslab", "docs", "data", "evidence", "reports", "notebooks", "tests", "vendor"}
+    folders = {"osslab", "docs", "data", "evidence", "reports", "notebooks", "tests", "vendor", "submission"}
     with zipfile.ZipFile(destination, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for path in sorted(ROOT.rglob("*")):
             relative = path.relative_to(ROOT)

@@ -54,8 +54,8 @@ def generate(stats, static, experiments):
     ax.grid(alpha=.15)
     save(fig, "monthly_commits")
     bar({r["author"] + " · " + r["email"].split("@")[0][:12]: r["commits"] for r in stats["top_authors"][:10]},
-        "贡献者提交次数（身份按 mailmap 后邮箱，不表示贡献质量）", "authors", True)
-    bar(stats["categories"], "提交标题关键词分类（不是缺陷修复率）", "commit_categories")
+        "作者提交数量（按邮箱身份汇总）", "authors", True)
+    bar(stats["categories"], "提交标题关键词分类", "commit_categories")
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
     for ax, key, title in zip(axes, ["issues", "pull_requests"], ["Issue 样本", "PR 样本"]):
         r = stats[key]
