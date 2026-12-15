@@ -1,0 +1,11 @@
+{
+  "repository": "more-itertools/more-itertools",
+  "clone_url": "https://github.com/more-itertools/more-itertools.git",
+  "source_commit": "08dca284ba5446a026afdc34067b658f9da989eb",
+  "upstream_dir": "upstream/more-itertools",
+  "github_pages": 4,
+  "github_per_page": 100,
+  "trace_limit": 20000,
+  "random_seed": 20261101,
+  "case_functions": ["chunked", "windowed", "peekable", "seekable", "one", "only", "divide"]
+}

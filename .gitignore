@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.coverage*
+upstream/
+tests/_runs/
+.browsers/
+
+!upstream/
+upstream/*
+!upstream/more-itertools.bundle
+!upstream/more-itertools-LICENSE.txt
+.env
+.env.*
+*.pem
+*.key
