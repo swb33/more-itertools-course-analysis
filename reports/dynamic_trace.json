@@ -1,0 +1,388 @@
+{
+  "events": [
+    {
+      "event": "call",
+      "function": "chunked",
+      "line": 215,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "chunked",
+      "line": 234,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "chunked",
+      "line": 237,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "chunked",
+      "line": 238,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "chunked",
+      "line": 250,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "chunked",
+      "line": 250,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "take",
+      "line": 113,
+      "file": "recipes.py"
+    },
+    {
+      "event": "line",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "return",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "call",
+      "function": "take",
+      "line": 113,
+      "file": "recipes.py"
+    },
+    {
+      "event": "line",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "return",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "call",
+      "function": "take",
+      "line": 113,
+      "file": "recipes.py"
+    },
+    {
+      "event": "line",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "return",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "call",
+      "function": "take",
+      "line": 113,
+      "file": "recipes.py"
+    },
+    {
+      "event": "line",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "return",
+      "function": "take",
+      "line": 126,
+      "file": "recipes.py"
+    },
+    {
+      "event": "call",
+      "function": "windowed",
+      "line": 1039,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1066,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1068,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1071,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1074,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1077,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1079,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1082,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "windowed",
+      "line": 1082,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "windowed",
+      "line": 1082,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1086,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1087,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1090,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1091,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "windowed",
+      "line": 1091,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "windowed",
+      "line": 1091,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "windowed",
+      "line": 1090,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "windowed",
+      "line": 1090,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "__init__",
+      "line": 381,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "__init__",
+      "line": 382,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "__init__",
+      "line": 383,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "__init__",
+      "line": 383,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "peek",
+      "line": 395,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "peek",
+      "line": 402,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "peek",
+      "line": 403,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "peek",
+      "line": 404,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "peek",
+      "line": 409,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "peek",
+      "line": 409,
+      "file": "more.py"
+    },
+    {
+      "event": "call",
+      "function": "__next__",
+      "line": 444,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "__next__",
+      "line": 445,
+      "file": "more.py"
+    },
+    {
+      "event": "line",
+      "function": "__next__",
+      "line": 446,
+      "file": "more.py"
+    },
+    {
+      "event": "return",
+      "function": "__next__",
+      "line": 446,
+      "file": "more.py"
+    }
+  ],
+  "calls": [
+    {
+      "caller": "dynamic_trace",
+      "callee": "chunked"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "take"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "take"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "take"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "take"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "windowed"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "windowed"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "windowed"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "__init__"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "peek"
+    },
+    {
+      "caller": "dynamic_trace",
+      "callee": "__next__"
+    }
+  ],
+  "total_events": 50,
+  "truncated": false,
+  "outputs": {
+    "chunks": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "windows": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4
+      ]
+    ]
+  },
+  "peekable_states": {
+    "before": [],
+    "after_peek": [
+      10
+    ],
+    "after_next": [],
+    "peek": 10,
+    "next": 10
+  }
+}

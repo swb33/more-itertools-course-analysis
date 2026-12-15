@@ -1,0 +1,33 @@
+test_closed_median_excludes_open_items (test_analysis.CommunityTests.test_closed_median_excludes_open_items) ... ok
+test_default_mode_uses_existing_cache (test_analysis.CommunityTests.test_default_mode_uses_existing_cache) ... ok
+test_empty_community (test_analysis.CommunityTests.test_empty_community) ... ok
+test_offline_cache_never_needs_network (test_analysis.CommunityTests.test_offline_cache_never_needs_network) ... ok
+test_offline_missing_cache_fails (test_analysis.CommunityTests.test_offline_missing_cache_fails) ... ok
+test_tool_crash_is_not_a_counterexample (test_analysis.CommunityTests.test_tool_crash_is_not_a_counterexample) ... ok
+test_classification_word_boundaries (test_analysis.GitParsingTests.test_classification_word_boundaries) ... ok
+test_empty_log (test_analysis.GitParsingTests.test_empty_log) ... ok
+test_malformed_log_is_not_silently_dropped (test_analysis.GitParsingTests.test_malformed_log_is_not_silently_dropped) ... ok
+test_multiple_records_and_root (test_analysis.GitParsingTests.test_multiple_records_and_root) ... ok
+test_unicode_author_and_subject (test_analysis.GitParsingTests.test_unicode_author_and_subject) ... ok
+test_comprehension_and_boolean_decisions (test_analysis.StaticAnalysisTests.test_comprehension_and_boolean_decisions) ... ok
+test_invalid_source_fails (test_analysis.StaticAnalysisTests.test_invalid_source_fails) ... ok
+test_method_qualified_names (test_analysis.StaticAnalysisTests.test_method_qualified_names) ... ok
+test_nested_decisions_do_not_inflate_parent (test_analysis.StaticAnalysisTests.test_nested_decisions_do_not_inflate_parent) ... ok
+test_current_data_and_statistical_totals_agree (test_analysis.StorageAndReportTests.test_current_data_and_statistical_totals_agree) ... ok
+test_database_rebuild_is_repeatable_and_queries_parameterized (test_analysis.StorageAndReportTests.test_database_rebuild_is_repeatable_and_queries_parameterized) ... ok
+test_html_escapes_untrusted_source_values (test_analysis.StorageAndReportTests.test_html_escapes_untrusted_source_values) ... ok
+test_report_images_exist (test_analysis.StorageAndReportTests.test_report_images_exist) ... ok
+test_adapter_preserves_order_and_values (test_analysis.TargetAndContractsTests.test_adapter_preserves_order_and_values) ... ok
+test_chunk_count_contract_matches_actual_group_count (test_analysis.TargetAndContractsTests.test_chunk_count_contract_matches_actual_group_count) ... ok
+test_counting_iterator_tracks_real_consumption (test_analysis.TargetAndContractsTests.test_counting_iterator_tracks_real_consumption) ... ok
+test_injected_fault_is_detected (test_analysis.TargetAndContractsTests.test_injected_fault_is_detected) ... ok
+test_invalid_contract_input (test_analysis.TargetAndContractsTests.test_invalid_contract_input) ... ok
+test_peek_is_non_consuming_for_result_sequence (test_analysis.TargetAndContractsTests.test_peek_is_non_consuming_for_result_sequence) ... ok
+test_real_source_location (test_analysis.TargetAndContractsTests.test_real_source_location) ... ok
+test_reference_window_is_independent_and_matches_cases (test_analysis.TargetAndContractsTests.test_reference_window_is_independent_and_matches_cases) ... ok
+test_reference_window_rejects_invalid_sizes (test_analysis.TargetAndContractsTests.test_reference_window_rejects_invalid_sizes) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.144s
+
+OK

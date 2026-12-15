@@ -1,0 +1,4330 @@
+{
+  "files": [
+    {
+      "file": "more_itertools/__init__.py",
+      "physical_lines": 6
+    },
+    {
+      "file": "more_itertools/more.py",
+      "physical_lines": 5659
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "physical_lines": 1617
+    }
+  ],
+  "function_count": 280,
+  "public_function_count": 163,
+  "public_function_docstring_ratio": 0.9877300613496932,
+  "functions": [
+    {
+      "file": "more_itertools/more.py",
+      "name": "dl_split",
+      "short_name": "dl_split",
+      "line": 194,
+      "end_line": 199,
+      "physical_lines": 6,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "dl_mul",
+      "short_name": "dl_mul",
+      "line": 201,
+      "end_line": 209,
+      "physical_lines": 9,
+      "decision_estimate": 1,
+      "calls": {
+        "dl_split": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_fsumprod",
+      "short_name": "_fsumprod",
+      "line": 211,
+      "end_line": 212,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "fsum": 1,
+        "chain.from_iterable": 1,
+        "map": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "chunked",
+      "short_name": "chunked",
+      "line": 215,
+      "end_line": 250,
+      "physical_lines": 36,
+      "decision_estimate": 5,
+      "calls": {
+        "ValueError": 2,
+        "iter": 2,
+        "partial": 1,
+        "ret": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "chunked.ret",
+      "short_name": "ret",
+      "line": 242,
+      "end_line": 246,
+      "physical_lines": 5,
+      "decision_estimate": 3,
+      "calls": {
+        "len": 1,
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "first",
+      "short_name": "first",
+      "line": 253,
+      "end_line": 277,
+      "physical_lines": 25,
+      "decision_estimate": 3,
+      "calls": {
+        "ValueError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "last",
+      "short_name": "last",
+      "line": 280,
+      "end_line": 302,
+      "physical_lines": 23,
+      "decision_estimate": 4,
+      "calls": {
+        "getattr": 1,
+        "next": 1,
+        "reversed": 1,
+        "deque": 1,
+        "ValueError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "nth_or_last",
+      "short_name": "nth_or_last",
+      "line": 305,
+      "end_line": 319,
+      "physical_lines": 15,
+      "decision_estimate": 1,
+      "calls": {
+        "last": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.__init__",
+      "short_name": "__init__",
+      "line": 381,
+      "end_line": 383,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "iter": 1,
+        "deque": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.__iter__",
+      "short_name": "__iter__",
+      "line": 385,
+      "end_line": 386,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.__bool__",
+      "short_name": "__bool__",
+      "line": 388,
+      "end_line": 393,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "self.peek": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.peek",
+      "short_name": "peek",
+      "line": 395,
+      "end_line": 409,
+      "physical_lines": 15,
+      "decision_estimate": 4,
+      "calls": {
+        "self._cache.append": 1,
+        "next": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.prepend",
+      "short_name": "prepend",
+      "line": 411,
+      "end_line": 440,
+      "physical_lines": 30,
+      "decision_estimate": 1,
+      "calls": {
+        "self._cache.extendleft": 1,
+        "reversed": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.__next__",
+      "short_name": "__next__",
+      "line": 444,
+      "end_line": 448,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "self._cache.popleft": 1,
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable._get_slice",
+      "short_name": "_get_slice",
+      "line": 450,
+      "end_line": 486,
+      "physical_lines": 37,
+      "decision_estimate": 17,
+      "calls": {
+        "ValueError": 1,
+        "self._cache.extend": 2,
+        "max": 1,
+        "min": 1,
+        "len": 1,
+        "islice": 1,
+        "list": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "peekable.__getitem__",
+      "short_name": "__getitem__",
+      "line": 488,
+      "end_line": 498,
+      "physical_lines": 11,
+      "decision_estimate": 4,
+      "calls": {
+        "isinstance": 1,
+        "self._get_slice": 1,
+        "len": 1,
+        "self._cache.extend": 2,
+        "islice": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "consumer",
+      "short_name": "consumer",
+      "line": 501,
+      "end_line": 530,
+      "physical_lines": 30,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "consumer.wrapper",
+      "short_name": "wrapper",
+      "line": 525,
+      "end_line": 528,
+      "physical_lines": 4,
+      "decision_estimate": 1,
+      "calls": {
+        "func": 1,
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "ilen",
+      "short_name": "ilen",
+      "line": 533,
+      "end_line": 555,
+      "physical_lines": 23,
+      "decision_estimate": 1,
+      "calls": {
+        "sum": 1,
+        "compress": 1,
+        "repeat": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "iterate",
+      "short_name": "iterate",
+      "line": 558,
+      "end_line": 575,
+      "physical_lines": 18,
+      "decision_estimate": 2,
+      "calls": {
+        "suppress": 1,
+        "func": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "with_iter",
+      "short_name": "with_iter",
+      "line": 578,
+      "end_line": 592,
+      "physical_lines": 15,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sized_iterator.__init__",
+      "short_name": "__init__",
+      "line": 612,
+      "end_line": 614,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "iter": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sized_iterator.__next__",
+      "short_name": "__next__",
+      "line": 616,
+      "end_line": 617,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sized_iterator.__iter__",
+      "short_name": "__iter__",
+      "line": 619,
+      "end_line": 620,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sized_iterator.__len__",
+      "short_name": "__len__",
+      "line": 622,
+      "end_line": 623,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "one",
+      "short_name": "one",
+      "line": 626,
+      "end_line": 682,
+      "physical_lines": 57,
+      "decision_estimate": 5,
+      "calls": {
+        "iter": 1,
+        "ValueError": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "raise_",
+      "short_name": "raise_",
+      "line": 685,
+      "end_line": 686,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "exception": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "strictly_n",
+      "short_name": "strictly_n",
+      "line": 689,
+      "end_line": 761,
+      "physical_lines": 73,
+      "decision_estimate": 6,
+      "calls": {
+        "raise_": 2,
+        "iter": 1,
+        "islice": 1,
+        "too_short": 1,
+        "too_long": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distinct_permutations",
+      "short_name": "distinct_permutations",
+      "line": 764,
+      "end_line": 914,
+      "physical_lines": 151,
+      "decision_estimate": 11,
+      "calls": {
+        "list": 1,
+        "items.sort": 1,
+        "defaultdict": 1,
+        "indices_dict[items.index(item)].append": 1,
+        "items.index": 2,
+        "indices.sort": 1,
+        "cycle": 1,
+        "indices_dict.items": 1,
+        "len": 1,
+        "partial": 1,
+        "algorithm": 2,
+        "permuted_items": 1,
+        "iter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distinct_permutations._full",
+      "short_name": "_full",
+      "line": 812,
+      "end_line": 833,
+      "physical_lines": 22,
+      "decision_estimate": 6,
+      "calls": {
+        "tuple": 1,
+        "range": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distinct_permutations._partial",
+      "short_name": "_partial",
+      "line": 836,
+      "end_line": 873,
+      "physical_lines": 38,
+      "decision_estimate": 8,
+      "calls": {
+        "range": 2,
+        "len": 1,
+        "tuple": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distinct_permutations.permuted_items",
+      "short_name": "permuted_items",
+      "line": 893,
+      "end_line": 896,
+      "physical_lines": 4,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 1,
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "derangements",
+      "short_name": "derangements",
+      "line": 917,
+      "end_line": 977,
+      "physical_lines": 61,
+      "decision_estimate": 1,
+      "calls": {
+        "tuple": 2,
+        "range": 1,
+        "len": 1,
+        "compress": 1,
+        "permutations": 2,
+        "map": 2,
+        "repeat": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "intersperse",
+      "short_name": "intersperse",
+      "line": 980,
+      "end_line": 1003,
+      "physical_lines": 24,
+      "decision_estimate": 3,
+      "calls": {
+        "ValueError": 1,
+        "islice": 2,
+        "interleave": 2,
+        "repeat": 2,
+        "chunked": 1,
+        "flatten": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "unique_to_each",
+      "short_name": "unique_to_each",
+      "line": 1006,
+      "end_line": 1036,
+      "physical_lines": 31,
+      "decision_estimate": 5,
+      "calls": {
+        "list": 2,
+        "Counter": 1,
+        "chain.from_iterable": 1,
+        "map": 1,
+        "filter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "windowed",
+      "short_name": "windowed",
+      "line": 1039,
+      "end_line": 1091,
+      "physical_lines": 53,
+      "decision_estimate": 7,
+      "calls": {
+        "ValueError": 2,
+        "iter": 1,
+        "deque": 1,
+        "islice": 2,
+        "len": 2,
+        "tuple": 3,
+        "map": 1,
+        "chain": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "substrings",
+      "short_name": "substrings",
+      "line": 1094,
+      "end_line": 1113,
+      "physical_lines": 20,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 1,
+        "len": 1,
+        "range": 3,
+        "map": 2,
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "substrings_indexes",
+      "short_name": "substrings_indexes",
+      "line": 1116,
+      "end_line": 1147,
+      "physical_lines": 32,
+      "decision_estimate": 4,
+      "calls": {
+        "range": 2,
+        "len": 2,
+        "reversed": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "bucket.__init__",
+      "short_name": "__init__",
+      "line": 1193,
+      "end_line": 1200,
+      "physical_lines": 8,
+      "decision_estimate": 2,
+      "calls": {
+        "iter": 1,
+        "defaultdict": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "bucket.__contains__",
+      "short_name": "__contains__",
+      "line": 1202,
+      "end_line": 1213,
+      "physical_lines": 12,
+      "decision_estimate": 3,
+      "calls": {
+        "self._validator": 1,
+        "next": 1,
+        "self._cache[value].appendleft": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "bucket._get_values",
+      "short_name": "_get_values",
+      "line": 1215,
+      "end_line": 1241,
+      "physical_lines": 27,
+      "decision_estimate": 8,
+      "calls": {
+        "self._cache.get": 1,
+        "self._cache[value].popleft": 1,
+        "next": 1,
+        "self._key": 1,
+        "deque": 1,
+        "self._validator": 1,
+        "self._cache[item_value].append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "bucket.__iter__",
+      "short_name": "__iter__",
+      "line": 1243,
+      "end_line": 1249,
+      "physical_lines": 7,
+      "decision_estimate": 3,
+      "calls": {
+        "self._key": 1,
+        "self._validator": 1,
+        "self._cache[item_value].append": 1,
+        "iter": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "bucket.__getitem__",
+      "short_name": "__getitem__",
+      "line": 1251,
+      "end_line": 1255,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "self._validator": 1,
+        "iter": 1,
+        "self._get_values": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "spy",
+      "short_name": "spy",
+      "line": 1258,
+      "end_line": 1296,
+      "physical_lines": 39,
+      "decision_estimate": 1,
+      "calls": {
+        "tee": 1,
+        "take": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "interleave",
+      "short_name": "interleave",
+      "line": 1299,
+      "end_line": 1310,
+      "physical_lines": 12,
+      "decision_estimate": 1,
+      "calls": {
+        "chain.from_iterable": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "interleave_longest",
+      "short_name": "interleave_longest",
+      "line": 1313,
+      "end_line": 1326,
+      "physical_lines": 14,
+      "decision_estimate": 1,
+      "calls": {
+        "flatten": 1,
+        "zip_longest": 1,
+        "filter": 1,
+        "partial": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "interleave_evenly",
+      "short_name": "interleave_evenly",
+      "line": 1329,
+      "end_line": 1395,
+      "physical_lines": 67,
+      "decision_estimate": 12,
+      "calls": {
+        "len": 5,
+        "ValueError": 2,
+        "sorted": 1,
+        "range": 1,
+        "iter": 1,
+        "sum": 1,
+        "next": 2,
+        "zip": 1,
+        "enumerate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "interleave_randomly",
+      "short_name": "interleave_randomly",
+      "line": 1398,
+      "end_line": 1418,
+      "physical_lines": 21,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 1,
+        "randrange": 1,
+        "len": 1,
+        "next": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "collapse",
+      "short_name": "collapse",
+      "line": 1421,
+      "end_line": 1478,
+      "physical_lines": 58,
+      "decision_estimate": 9,
+      "calls": {
+        "deque": 1,
+        "stack.appendleft": 3,
+        "repeat": 1,
+        "stack.popleft": 1,
+        "isinstance": 2,
+        "iter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "side_effect",
+      "short_name": "side_effect",
+      "line": 1481,
+      "end_line": 1539,
+      "physical_lines": 59,
+      "decision_estimate": 6,
+      "calls": {
+        "before": 1,
+        "func": 2,
+        "chunked": 1,
+        "after": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sliced",
+      "short_name": "sliced",
+      "line": 1542,
+      "end_line": 1576,
+      "physical_lines": 35,
+      "decision_estimate": 4,
+      "calls": {
+        "ValueError": 1,
+        "takewhile": 1,
+        "count": 1,
+        "ret": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sliced.ret",
+      "short_name": "ret",
+      "line": 1568,
+      "end_line": 1572,
+      "physical_lines": 5,
+      "decision_estimate": 3,
+      "calls": {
+        "len": 1,
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "split_at",
+      "short_name": "split_at",
+      "line": 1579,
+      "end_line": 1620,
+      "physical_lines": 42,
+      "decision_estimate": 6,
+      "calls": {
+        "list": 2,
+        "iter": 1,
+        "pred": 1,
+        "buf.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "split_before",
+      "short_name": "split_before",
+      "line": 1623,
+      "end_line": 1657,
+      "physical_lines": 35,
+      "decision_estimate": 8,
+      "calls": {
+        "list": 1,
+        "iter": 1,
+        "pred": 1,
+        "buf.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "split_after",
+      "short_name": "split_after",
+      "line": 1660,
+      "end_line": 1697,
+      "physical_lines": 38,
+      "decision_estimate": 9,
+      "calls": {
+        "list": 2,
+        "iter": 1,
+        "buf.append": 1,
+        "pred": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "split_when",
+      "short_name": "split_when",
+      "line": 1700,
+      "end_line": 1744,
+      "physical_lines": 45,
+      "decision_estimate": 7,
+      "calls": {
+        "list": 1,
+        "iter": 1,
+        "next": 1,
+        "pred": 1,
+        "buf.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "split_into",
+      "short_name": "split_into",
+      "line": 1747,
+      "end_line": 1789,
+      "physical_lines": 43,
+      "decision_estimate": 3,
+      "calls": {
+        "iter": 1,
+        "list": 2,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "padded",
+      "short_name": "padded",
+      "line": 1792,
+      "end_line": 1834,
+      "physical_lines": 43,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 1,
+        "chain": 2,
+        "repeat": 1,
+        "ValueError": 1,
+        "chain.from_iterable": 1,
+        "slice_generator": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "padded.slice_generator",
+      "short_name": "slice_generator",
+      "line": 1825,
+      "end_line": 1828,
+      "physical_lines": 4,
+      "decision_estimate": 2,
+      "calls": {
+        "islice": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "repeat_each",
+      "short_name": "repeat_each",
+      "line": 1837,
+      "end_line": 1843,
+      "physical_lines": 7,
+      "decision_estimate": 1,
+      "calls": {
+        "chain.from_iterable": 1,
+        "map": 1,
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "repeat_last",
+      "short_name": "repeat_last",
+      "line": 1846,
+      "end_line": 1862,
+      "physical_lines": 17,
+      "decision_estimate": 3,
+      "calls": {
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distribute",
+      "short_name": "distribute",
+      "line": 1865,
+      "end_line": 1899,
+      "physical_lines": 35,
+      "decision_estimate": 3,
+      "calls": {
+        "ValueError": 1,
+        "tee": 1,
+        "islice": 1,
+        "enumerate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "stagger",
+      "short_name": "stagger",
+      "line": 1902,
+      "end_line": 1927,
+      "physical_lines": 26,
+      "decision_estimate": 1,
+      "calls": {
+        "tee": 1,
+        "len": 1,
+        "zip_offset": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "zip_offset",
+      "short_name": "zip_offset",
+      "line": 1930,
+      "end_line": 1966,
+      "physical_lines": 37,
+      "decision_estimate": 6,
+      "calls": {
+        "len": 2,
+        "ValueError": 1,
+        "zip": 2,
+        "staggered.append": 3,
+        "chain": 1,
+        "repeat": 1,
+        "islice": 1,
+        "zip_longest": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sort_together",
+      "short_name": "sort_together",
+      "line": 1969,
+      "end_line": 2039,
+      "physical_lines": 71,
+      "decision_estimate": 3,
+      "calls": {
+        "itemgetter": 2,
+        "list": 2,
+        "len": 1,
+        "key": 2,
+        "get_key_items": 1,
+        "zip": 2,
+        "sorted": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "unzip",
+      "short_name": "unzip",
+      "line": 2042,
+      "end_line": 2080,
+      "physical_lines": 39,
+      "decision_estimate": 3,
+      "calls": {
+        "spy": 1,
+        "tee": 1,
+        "len": 1,
+        "tuple": 1,
+        "iter_suppress": 1,
+        "map": 1,
+        "itemgetter": 1,
+        "enumerate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "divide",
+      "short_name": "divide",
+      "line": 2083,
+      "end_line": 2131,
+      "physical_lines": 49,
+      "decision_estimate": 5,
+      "calls": {
+        "ValueError": 1,
+        "tuple": 1,
+        "divmod": 1,
+        "len": 1,
+        "range": 1,
+        "ret.append": 1,
+        "iter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "always_iterable",
+      "short_name": "always_iterable",
+      "line": 2134,
+      "end_line": 2184,
+      "physical_lines": 51,
+      "decision_estimate": 5,
+      "calls": {
+        "iter": 4,
+        "isinstance": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "adjacent",
+      "short_name": "adjacent",
+      "line": 2187,
+      "end_line": 2223,
+      "physical_lines": 37,
+      "decision_estimate": 2,
+      "calls": {
+        "ValueError": 1,
+        "tee": 1,
+        "chain": 1,
+        "map": 2,
+        "windowed": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "groupby_transform",
+      "short_name": "groupby_transform",
+      "line": 2226,
+      "end_line": 2273,
+      "physical_lines": 48,
+      "decision_estimate": 5,
+      "calls": {
+        "groupby": 1,
+        "map": 1,
+        "reducefunc": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__init__",
+      "short_name": "__init__",
+      "line": 2331,
+      "end_line": 2354,
+      "physical_lines": 24,
+      "decision_estimate": 6,
+      "calls": {
+        "len": 1,
+        "type(self._stop)": 1,
+        "type": 4,
+        "type(self._stop - self._start)": 2,
+        "TypeError": 2,
+        "type(self._step)": 1,
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__bool__",
+      "short_name": "__bool__",
+      "line": 2356,
+      "end_line": 2360,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__contains__",
+      "short_name": "__contains__",
+      "line": 2362,
+      "end_line": 2367,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "self.index": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__eq__",
+      "short_name": "__eq__",
+      "line": 2369,
+      "end_line": 2392,
+      "physical_lines": 24,
+      "decision_estimate": 7,
+      "calls": {
+        "isinstance": 1,
+        "len": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__getitem__",
+      "short_name": "__getitem__",
+      "line": 2394,
+      "end_line": 2408,
+      "physical_lines": 15,
+      "decision_estimate": 3,
+      "calls": {
+        "isinstance": 2,
+        "self._get_by_index": 1,
+        "key.indices": 1,
+        "numeric_range": 1,
+        "TypeError": 1,
+        "type": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__hash__",
+      "short_name": "__hash__",
+      "line": 2410,
+      "end_line": 2419,
+      "physical_lines": 10,
+      "decision_estimate": 3,
+      "calls": {
+        "len": 1,
+        "hash": 3
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__iter__",
+      "short_name": "__iter__",
+      "line": 2421,
+      "end_line": 2426,
+      "physical_lines": 6,
+      "decision_estimate": 3,
+      "calls": {
+        "count": 1,
+        "takewhile": 2,
+        "partial": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__len__",
+      "short_name": "__len__",
+      "line": 2428,
+      "end_line": 2429,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range._len",
+      "short_name": "_len",
+      "line": 2432,
+      "end_line": 2455,
+      "physical_lines": 24,
+      "decision_estimate": 6,
+      "calls": {
+        "divmod": 1,
+        "int": 2,
+        "self._before_stop": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range._before_stop",
+      "short_name": "_before_stop",
+      "line": 2457,
+      "end_line": 2459,
+      "physical_lines": 3,
+      "decision_estimate": 2,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__reduce__",
+      "short_name": "__reduce__",
+      "line": 2461,
+      "end_line": 2462,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__repr__",
+      "short_name": "__repr__",
+      "line": 2464,
+      "end_line": 2469,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.__reversed__",
+      "short_name": "__reversed__",
+      "line": 2471,
+      "end_line": 2475,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "reversed": 1,
+        "range": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.count",
+      "short_name": "count",
+      "line": 2477,
+      "end_line": 2478,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "int": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range.index",
+      "short_name": "index",
+      "line": 2480,
+      "end_line": 2490,
+      "physical_lines": 11,
+      "decision_estimate": 4,
+      "calls": {
+        "divmod": 2,
+        "self._index_near": 2,
+        "int": 2,
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range._index_near",
+      "short_name": "_index_near",
+      "line": 2492,
+      "end_line": 2505,
+      "physical_lines": 14,
+      "decision_estimate": 4,
+      "calls": {
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "numeric_range._get_by_index",
+      "short_name": "_get_by_index",
+      "line": 2507,
+      "end_line": 2512,
+      "physical_lines": 6,
+      "decision_estimate": 4,
+      "calls": {
+        "IndexError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "count_cycle",
+      "short_name": "count_cycle",
+      "line": 2515,
+      "end_line": 2529,
+      "physical_lines": 15,
+      "decision_estimate": 3,
+      "calls": {
+        "product": 1,
+        "range": 1,
+        "tuple": 1,
+        "iter": 1,
+        "zip": 1,
+        "repeat_each": 1,
+        "count": 1,
+        "len": 1,
+        "cycle": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "mark_ends",
+      "short_name": "mark_ends",
+      "line": 2532,
+      "end_line": 2559,
+      "physical_lines": 28,
+      "decision_estimate": 3,
+      "calls": {
+        "iter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "locate",
+      "short_name": "locate",
+      "line": 2562,
+      "end_line": 2612,
+      "physical_lines": 51,
+      "decision_estimate": 6,
+      "calls": {
+        "compress": 2,
+        "count": 2,
+        "map": 1,
+        "ValueError": 1,
+        "windowed": 1,
+        "pred": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "longest_common_prefix",
+      "short_name": "longest_common_prefix",
+      "line": 2615,
+      "end_line": 2622,
+      "physical_lines": 8,
+      "decision_estimate": 2,
+      "calls": {
+        "takewhile": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "lstrip",
+      "short_name": "lstrip",
+      "line": 2625,
+      "end_line": 2640,
+      "physical_lines": 16,
+      "decision_estimate": 1,
+      "calls": {
+        "dropwhile": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "rstrip",
+      "short_name": "rstrip",
+      "line": 2643,
+      "end_line": 2666,
+      "physical_lines": 24,
+      "decision_estimate": 3,
+      "calls": {
+        "pred": 1,
+        "cache_append": 1,
+        "cache_clear": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "strip",
+      "short_name": "strip",
+      "line": 2669,
+      "end_line": 2683,
+      "physical_lines": 15,
+      "decision_estimate": 1,
+      "calls": {
+        "rstrip": 1,
+        "lstrip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "islice_extended.__init__",
+      "short_name": "__init__",
+      "line": 2712,
+      "end_line": 2717,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "iter": 1,
+        "_islice_helper": 1,
+        "slice": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "islice_extended.__iter__",
+      "short_name": "__iter__",
+      "line": 2719,
+      "end_line": 2720,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "islice_extended.__next__",
+      "short_name": "__next__",
+      "line": 2722,
+      "end_line": 2723,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "islice_extended.__getitem__",
+      "short_name": "__getitem__",
+      "line": 2725,
+      "end_line": 2729,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "isinstance": 1,
+        "islice_extended": 1,
+        "_islice_helper": 1,
+        "TypeError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_islice_helper",
+      "short_name": "_islice_helper",
+      "line": 2732,
+      "end_line": 2840,
+      "physical_lines": 109,
+      "decision_estimate": 23,
+      "calls": {
+        "ValueError": 1,
+        "count": 2,
+        "compress": 2,
+        "deque": 3,
+        "next": 4,
+        "max": 2,
+        "min": 2,
+        "range": 1,
+        "cache.popleft": 4,
+        "islice": 5,
+        "enumerate": 1,
+        "cache.append": 1,
+        "list": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "always_reversible",
+      "short_name": "always_reversible",
+      "line": 2843,
+      "end_line": 2858,
+      "physical_lines": 16,
+      "decision_estimate": 2,
+      "calls": {
+        "reversed": 2,
+        "list": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "consecutive_groups",
+      "short_name": "consecutive_groups",
+      "line": 2861,
+      "end_line": 2908,
+      "physical_lines": 48,
+      "decision_estimate": 3,
+      "calls": {
+        "ordering": 1,
+        "groupby": 1,
+        "enumerate": 1,
+        "map": 1,
+        "itemgetter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "difference",
+      "short_name": "difference",
+      "line": 2911,
+      "end_line": 2950,
+      "physical_lines": 40,
+      "decision_estimate": 3,
+      "calls": {
+        "tee": 1,
+        "next": 1,
+        "iter": 1,
+        "map": 2,
+        "chain": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "SequenceView.__init__",
+      "short_name": "__init__",
+      "line": 2983,
+      "end_line": 2986,
+      "physical_lines": 4,
+      "decision_estimate": 2,
+      "calls": {
+        "isinstance": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "SequenceView.__getitem__",
+      "short_name": "__getitem__",
+      "line": 2988,
+      "end_line": 2989,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "SequenceView.__len__",
+      "short_name": "__len__",
+      "line": 2991,
+      "end_line": 2992,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "len": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "SequenceView.__repr__",
+      "short_name": "__repr__",
+      "line": 2994,
+      "end_line": 2995,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.__init__",
+      "short_name": "__init__",
+      "line": 3109,
+      "end_line": 3118,
+      "physical_lines": 10,
+      "decision_estimate": 3,
+      "calls": {
+        "peekable": 1,
+        "iter": 1,
+        "deque": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.__iter__",
+      "short_name": "__iter__",
+      "line": 3120,
+      "end_line": 3121,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.__next__",
+      "short_name": "__next__",
+      "line": 3123,
+      "end_line": 3135,
+      "physical_lines": 13,
+      "decision_estimate": 3,
+      "calls": {
+        "next": 1,
+        "self._cache.append": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.__bool__",
+      "short_name": "__bool__",
+      "line": 3137,
+      "end_line": 3142,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "self.peek": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.peek",
+      "short_name": "peek",
+      "line": 3144,
+      "end_line": 3156,
+      "physical_lines": 13,
+      "decision_estimate": 5,
+      "calls": {
+        "self._source.peek": 1,
+        "next": 1,
+        "len": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.elements",
+      "short_name": "elements",
+      "line": 3158,
+      "end_line": 3159,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "SequenceView": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.seek",
+      "short_name": "seek",
+      "line": 3161,
+      "end_line": 3165,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "len": 1,
+        "consume": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.relative_seek",
+      "short_name": "relative_seek",
+      "line": 3167,
+      "end_line": 3171,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "len": 1,
+        "self.seek": 1,
+        "max": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "seekable.__getitem__",
+      "short_name": "__getitem__",
+      "line": 3173,
+      "end_line": 3174,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "run_length.encode",
+      "short_name": "encode",
+      "line": 3198,
+      "end_line": 3199,
+      "physical_lines": 2,
+      "decision_estimate": 2,
+      "calls": {
+        "ilen": 1,
+        "groupby": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "run_length.decode",
+      "short_name": "decode",
+      "line": 3202,
+      "end_line": 3203,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "chain.from_iterable": 1,
+        "starmap": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "exactly_n",
+      "short_name": "exactly_n",
+      "line": 3206,
+      "end_line": 3234,
+      "physical_lines": 29,
+      "decision_estimate": 6,
+      "calls": {
+        "filter": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "circular_shifts",
+      "short_name": "circular_shifts",
+      "line": 3237,
+      "end_line": 3264,
+      "physical_lines": 28,
+      "decision_estimate": 3,
+      "calls": {
+        "deque": 1,
+        "ValueError": 1,
+        "buffer.rotate": 2,
+        "len": 1,
+        "math.gcd": 1,
+        "repeat": 1,
+        "tuple": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "make_decorator",
+      "short_name": "make_decorator",
+      "line": 3267,
+      "end_line": 3330,
+      "physical_lines": 64,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "make_decorator.decorator",
+      "short_name": "decorator",
+      "line": 3318,
+      "end_line": 3328,
+      "physical_lines": 11,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "make_decorator.decorator.outer_wrapper",
+      "short_name": "outer_wrapper",
+      "line": 3319,
+      "end_line": 3326,
+      "physical_lines": 8,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "make_decorator.decorator.outer_wrapper.inner_wrapper",
+      "short_name": "inner_wrapper",
+      "line": 3320,
+      "end_line": 3324,
+      "physical_lines": 5,
+      "decision_estimate": 1,
+      "calls": {
+        "f": 1,
+        "list": 1,
+        "wrapping_args_.insert": 1,
+        "wrapping_func": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "map_reduce",
+      "short_name": "map_reduce",
+      "line": 3333,
+      "end_line": 3410,
+      "physical_lines": 78,
+      "decision_estimate": 6,
+      "calls": {
+        "defaultdict": 1,
+        "keyfunc": 2,
+        "ret[key].append": 2,
+        "valuefunc": 1,
+        "ret.items": 1,
+        "reducefunc": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "rlocate",
+      "short_name": "rlocate",
+      "line": 3413,
+      "end_line": 3453,
+      "physical_lines": 41,
+      "decision_estimate": 4,
+      "calls": {
+        "len": 1,
+        "locate": 2,
+        "reversed": 2,
+        "list": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "replace",
+      "short_name": "replace",
+      "line": 3456,
+      "end_line": 3521,
+      "physical_lines": 66,
+      "decision_estimate": 10,
+      "calls": {
+        "ValueError": 1,
+        "tuple": 2,
+        "chain": 1,
+        "repeat": 1,
+        "windowed": 1,
+        "pred": 1,
+        "consume": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "partitions",
+      "short_name": "partitions",
+      "line": 3524,
+      "end_line": 3541,
+      "physical_lines": 18,
+      "decision_estimate": 3,
+      "calls": {
+        "list": 1,
+        "len": 1,
+        "powerset": 1,
+        "range": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "set_partitions",
+      "short_name": "set_partitions",
+      "line": 3544,
+      "end_line": 3622,
+      "physical_lines": 79,
+      "decision_estimate": 11,
+      "calls": {
+        "list": 1,
+        "len": 3,
+        "ValueError": 1,
+        "range": 1,
+        "filter": 2,
+        "all": 2,
+        "set_partitions_helper": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "set_partitions.set_partitions_helper",
+      "short_name": "set_partitions_helper",
+      "line": 3598,
+      "end_line": 3610,
+      "physical_lines": 13,
+      "decision_estimate": 7,
+      "calls": {
+        "len": 2,
+        "set_partitions_helper": 2,
+        "range": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "time_limited.__init__",
+      "short_name": "__init__",
+      "line": 3652,
+      "end_line": 3658,
+      "physical_lines": 7,
+      "decision_estimate": 2,
+      "calls": {
+        "ValueError": 1,
+        "iter": 1,
+        "monotonic": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "time_limited.__iter__",
+      "short_name": "__iter__",
+      "line": 3660,
+      "end_line": 3661,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "time_limited.__next__",
+      "short_name": "__next__",
+      "line": 3663,
+      "end_line": 3672,
+      "physical_lines": 10,
+      "decision_estimate": 3,
+      "calls": {
+        "next": 1,
+        "monotonic": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "only",
+      "short_name": "only",
+      "line": 3675,
+      "end_line": 3710,
+      "physical_lines": 36,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 1,
+        "ValueError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "ichunked",
+      "short_name": "ichunked",
+      "line": 3713,
+      "end_line": 3744,
+      "physical_lines": 32,
+      "decision_estimate": 5,
+      "calls": {
+        "ValueError": 1,
+        "iter": 1,
+        "islice": 1,
+        "tee": 1,
+        "chain": 1,
+        "consume": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "iequals",
+      "short_name": "iequals",
+      "line": 3747,
+      "end_line": 3767,
+      "physical_lines": 21,
+      "decision_estimate": 2,
+      "calls": {
+        "all": 1,
+        "map": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "distinct_combinations",
+      "short_name": "distinct_combinations",
+      "line": 3770,
+      "end_line": 3807,
+      "physical_lines": 38,
+      "decision_estimate": 6,
+      "calls": {
+        "ValueError": 1,
+        "tuple": 2,
+        "unique_everseen": 2,
+        "enumerate": 2,
+        "itemgetter": 2,
+        "next": 1,
+        "generators.pop": 1,
+        "generators.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "filter_except",
+      "short_name": "filter_except",
+      "line": 3810,
+      "end_line": 3831,
+      "physical_lines": 22,
+      "decision_estimate": 3,
+      "calls": {
+        "validator": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "map_except",
+      "short_name": "map_except",
+      "line": 3834,
+      "end_line": 3852,
+      "physical_lines": 19,
+      "decision_estimate": 3,
+      "calls": {
+        "function": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "map_if",
+      "short_name": "map_if",
+      "line": 3855,
+      "end_line": 3880,
+      "physical_lines": 26,
+      "decision_estimate": 6,
+      "calls": {
+        "pred": 2,
+        "func": 2,
+        "func_else": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_sample_unweighted",
+      "short_name": "_sample_unweighted",
+      "line": 3883,
+      "end_line": 3900,
+      "physical_lines": 18,
+      "decision_estimate": 4,
+      "calls": {
+        "list": 1,
+        "islice": 2,
+        "len": 1,
+        "ValueError": 1,
+        "suppress": 1,
+        "random": 2,
+        "floor": 1,
+        "log": 1,
+        "log1p": 1,
+        "next": 1,
+        "randrange": 1,
+        "shuffle": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_sample_weighted",
+      "short_name": "_sample_weighted",
+      "line": 3903,
+      "end_line": 3939,
+      "physical_lines": 37,
+      "decision_estimate": 7,
+      "calls": {
+        "log": 4,
+        "random": 3,
+        "take": 1,
+        "zip": 2,
+        "len": 1,
+        "ValueError": 1,
+        "heapify": 1,
+        "exp": 1,
+        "uniform": 1,
+        "heapreplace": 1,
+        "shuffle": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_sample_counted",
+      "short_name": "_sample_counted",
+      "line": 3942,
+      "end_line": 3974,
+      "physical_lines": 33,
+      "decision_estimate": 5,
+      "calls": {
+        "suppress": 2,
+        "range": 1,
+        "reservoir.append": 1,
+        "feed": 2,
+        "len": 1,
+        "ValueError": 1,
+        "random": 2,
+        "floor": 1,
+        "log": 1,
+        "log1p": 1,
+        "randrange": 1,
+        "shuffle": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_sample_counted.feed",
+      "short_name": "feed",
+      "line": 3946,
+      "end_line": 3955,
+      "physical_lines": 10,
+      "decision_estimate": 2,
+      "calls": {
+        "next": 2
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "sample",
+      "short_name": "sample",
+      "line": 3977,
+      "end_line": 4057,
+      "physical_lines": 81,
+      "decision_estimate": 7,
+      "calls": {
+        "iter": 3,
+        "ValueError": 1,
+        "TypeError": 1,
+        "_sample_weighted": 1,
+        "_sample_counted": 1,
+        "_sample_unweighted": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "is_sorted",
+      "short_name": "is_sorted",
+      "line": 4060,
+      "end_line": 4089,
+      "physical_lines": 30,
+      "decision_estimate": 4,
+      "calls": {
+        "map": 3,
+        "tee": 1,
+        "next": 1,
+        "all": 1,
+        "any": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.__init__",
+      "short_name": "__init__",
+      "line": 4150,
+      "end_line": 4160,
+      "physical_lines": 11,
+      "decision_estimate": 1,
+      "calls": {
+        "__import__": 1,
+        "self._module.ThreadPoolExecutor": 1,
+        "self._reader": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.__enter__",
+      "short_name": "__enter__",
+      "line": 4162,
+      "end_line": 4163,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.__exit__",
+      "short_name": "__exit__",
+      "line": 4165,
+      "end_line": 4167,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "self._executor.shutdown": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.__iter__",
+      "short_name": "__iter__",
+      "line": 4169,
+      "end_line": 4170,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.__next__",
+      "short_name": "__next__",
+      "line": 4172,
+      "end_line": 4173,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.done",
+      "short_name": "done",
+      "line": 4176,
+      "end_line": 4179,
+      "physical_lines": 4,
+      "decision_estimate": 2,
+      "calls": {
+        "self._future.done": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter.result",
+      "short_name": "result",
+      "line": 4182,
+      "end_line": 4189,
+      "physical_lines": 8,
+      "decision_estimate": 3,
+      "calls": {
+        "self._future.result": 1,
+        "RuntimeError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter._reader",
+      "short_name": "_reader",
+      "line": 4191,
+      "end_line": 4226,
+      "physical_lines": 36,
+      "decision_estimate": 6,
+      "calls": {
+        "Queue": 1,
+        "self._executor.submit": 1,
+        "q.get": 1,
+        "q.task_done": 2,
+        "self._future.done": 1,
+        "q.get_nowait": 1,
+        "remaining.append": 1,
+        "q.join": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "callback_iter._reader.callback",
+      "short_name": "callback",
+      "line": 4194,
+      "end_line": 4198,
+      "physical_lines": 5,
+      "decision_estimate": 2,
+      "calls": {
+        "AbortThread": 1,
+        "q.put": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "windowed_complete",
+      "short_name": "windowed_complete",
+      "line": 4229,
+      "end_line": 4266,
+      "physical_lines": 38,
+      "decision_estimate": 4,
+      "calls": {
+        "ValueError": 2,
+        "tuple": 1,
+        "len": 1,
+        "range": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "all_unique",
+      "short_name": "all_unique",
+      "line": 4269,
+      "end_line": 4301,
+      "physical_lines": 33,
+      "decision_estimate": 6,
+      "calls": {
+        "set": 1,
+        "map": 1,
+        "seenset_add": 1,
+        "seenlist_add": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "nth_product",
+      "short_name": "nth_product",
+      "line": 4304,
+      "end_line": 4337,
+      "physical_lines": 34,
+      "decision_estimate": 4,
+      "calls": {
+        "tuple": 3,
+        "map": 2,
+        "reversed": 2,
+        "prod": 1,
+        "zip": 1,
+        "result.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "nth_permutation",
+      "short_name": "nth_permutation",
+      "line": 4340,
+      "end_line": 4373,
+      "physical_lines": 34,
+      "decision_estimate": 6,
+      "calls": {
+        "list": 1,
+        "len": 1,
+        "perm": 1,
+        "range": 1,
+        "divmod": 1,
+        "tuple": 1,
+        "map": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "nth_combination_with_replacement",
+      "short_name": "nth_combination_with_replacement",
+      "line": 4376,
+      "end_line": 4416,
+      "physical_lines": 41,
+      "decision_estimate": 9,
+      "calls": {
+        "tuple": 2,
+        "len": 1,
+        "comb": 2,
+        "result.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "value_chain",
+      "short_name": "value_chain",
+      "line": 4419,
+      "end_line": 4453,
+      "physical_lines": 35,
+      "decision_estimate": 4,
+      "calls": {
+        "isinstance": 1,
+        "iter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "product_index",
+      "short_name": "product_index",
+      "line": 4456,
+      "end_line": 4483,
+      "physical_lines": 28,
+      "decision_estimate": 3,
+      "calls": {
+        "tuple": 2,
+        "map": 1,
+        "len": 3,
+        "ValueError": 1,
+        "zip": 1,
+        "pool.index": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "combination_index",
+      "short_name": "combination_index",
+      "line": 4486,
+      "end_line": 4525,
+      "physical_lines": 40,
+      "decision_estimate": 7,
+      "calls": {
+        "enumerate": 3,
+        "next": 2,
+        "indexes.append": 1,
+        "ValueError": 1,
+        "last": 1,
+        "reversed": 1,
+        "comb": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "combination_with_replacement_index",
+      "short_name": "combination_with_replacement_index",
+      "line": 4528,
+      "end_line": 4568,
+      "physical_lines": 41,
+      "decision_estimate": 5,
+      "calls": {
+        "tuple": 2,
+        "len": 2,
+        "pool.index": 1,
+        "ValueError": 1,
+        "range": 1,
+        "comb": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "permutation_index",
+      "short_name": "permutation_index",
+      "line": 4571,
+      "end_line": 4592,
+      "physical_lines": 22,
+      "decision_estimate": 2,
+      "calls": {
+        "list": 1,
+        "zip": 1,
+        "range": 1,
+        "len": 1,
+        "pool.index": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "countable.__init__",
+      "short_name": "__init__",
+      "line": 4613,
+      "end_line": 4615,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "iter": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "countable.__iter__",
+      "short_name": "__iter__",
+      "line": 4617,
+      "end_line": 4618,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "countable.__next__",
+      "short_name": "__next__",
+      "line": 4620,
+      "end_line": 4624,
+      "physical_lines": 5,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "chunked_even",
+      "short_name": "chunked_even",
+      "line": 4627,
+      "end_line": 4679,
+      "physical_lines": 53,
+      "decision_estimate": 11,
+      "calls": {
+        "ValueError": 1,
+        "iter": 1,
+        "list": 1,
+        "islice": 2,
+        "map": 1,
+        "len": 1,
+        "divmod": 2,
+        "range": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "zip_broadcast",
+      "short_name": "zip_broadcast",
+      "line": 4682,
+      "end_line": 4733,
+      "physical_lines": 52,
+      "decision_estimate": 7,
+      "calls": {
+        "len": 1,
+        "enumerate": 1,
+        "get_iterator": 1,
+        "iterables.append": 1,
+        "iterable_positions.append": 1,
+        "tuple": 2,
+        "zip": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "zip_broadcast.get_iterator",
+      "short_name": "get_iterator",
+      "line": 4704,
+      "end_line": 4710,
+      "physical_lines": 7,
+      "decision_estimate": 4,
+      "calls": {
+        "isinstance": 1,
+        "iter": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "unique_in_window",
+      "short_name": "unique_in_window",
+      "line": 4736,
+      "end_line": 4780,
+      "physical_lines": 45,
+      "decision_estimate": 7,
+      "calls": {
+        "ValueError": 1,
+        "deque": 1,
+        "Counter": 1,
+        "len": 1,
+        "key": 1,
+        "window.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "duplicates_everseen",
+      "short_name": "duplicates_everseen",
+      "line": 4783,
+      "end_line": 4815,
+      "physical_lines": 33,
+      "decision_estimate": 6,
+      "calls": {
+        "set": 1,
+        "key": 1,
+        "seen_set.add": 1,
+        "seen_list.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "duplicates_justseen",
+      "short_name": "duplicates_justseen",
+      "line": 4818,
+      "end_line": 4829,
+      "physical_lines": 12,
+      "decision_estimate": 3,
+      "calls": {
+        "flatten": 1,
+        "groupby": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "classify_unique",
+      "short_name": "classify_unique",
+      "line": 4832,
+      "end_line": 4871,
+      "physical_lines": 40,
+      "decision_estimate": 7,
+      "calls": {
+        "set": 1,
+        "enumerate": 1,
+        "key": 1,
+        "seen_set.add": 1,
+        "seen_list.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "minmax",
+      "short_name": "minmax",
+      "line": 4874,
+      "end_line": 4956,
+      "physical_lines": 83,
+      "decision_estimate": 17,
+      "calls": {
+        "iter": 1,
+        "next": 1,
+        "ValueError": 1,
+        "zip_longest": 2,
+        "key": 3
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "constrained_batches",
+      "short_name": "constrained_batches",
+      "line": 4959,
+      "end_line": 5008,
+      "physical_lines": 50,
+      "decision_estimate": 11,
+      "calls": {
+        "ValueError": 3,
+        "get_len": 1,
+        "tuple": 2,
+        "batch.clear": 1,
+        "batch.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "gray_product",
+      "short_name": "gray_product",
+      "line": 5011,
+      "end_line": 5054,
+      "physical_lines": 44,
+      "decision_estimate": 8,
+      "calls": {
+        "tuple": 2,
+        "map": 1,
+        "len": 3,
+        "ValueError": 1,
+        "list": 1,
+        "range": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "partial_product",
+      "short_name": "partial_product",
+      "line": 5057,
+      "end_line": 5084,
+      "physical_lines": 28,
+      "decision_estimate": 5,
+      "calls": {
+        "tuple": 4,
+        "map": 2,
+        "next": 1,
+        "enumerate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "takewhile_inclusive",
+      "short_name": "takewhile_inclusive",
+      "line": 5087,
+      "end_line": 5098,
+      "physical_lines": 12,
+      "decision_estimate": 3,
+      "calls": {
+        "predicate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "outer_product",
+      "short_name": "outer_product",
+      "line": 5101,
+      "end_line": 5132,
+      "physical_lines": 32,
+      "decision_estimate": 1,
+      "calls": {
+        "tuple": 1,
+        "batched": 1,
+        "starmap": 1,
+        "func": 1,
+        "product": 1,
+        "len": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "iter_suppress",
+      "short_name": "iter_suppress",
+      "line": 5135,
+      "end_line": 5155,
+      "physical_lines": 21,
+      "decision_estimate": 2,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "filter_map",
+      "short_name": "filter_map",
+      "line": 5158,
+      "end_line": 5169,
+      "physical_lines": 12,
+      "decision_estimate": 3,
+      "calls": {
+        "func": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "powerset_of_sets",
+      "short_name": "powerset_of_sets",
+      "line": 5172,
+      "end_line": 5190,
+      "physical_lines": 19,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 1,
+        "dict.fromkeys": 1,
+        "map": 1,
+        "zip": 1,
+        "baseset": 1,
+        "chain.from_iterable": 1,
+        "starmap": 1,
+        "combinations": 1,
+        "range": 1,
+        "len": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "join_mappings",
+      "short_name": "join_mappings",
+      "line": 5193,
+      "end_line": 5208,
+      "physical_lines": 16,
+      "decision_estimate": 3,
+      "calls": {
+        "defaultdict": 1,
+        "field_to_map.items": 1,
+        "mapping.items": 1,
+        "dict": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_complex_sumprod",
+      "short_name": "_complex_sumprod",
+      "line": 5211,
+      "end_line": 5222,
+      "physical_lines": 12,
+      "decision_estimate": 1,
+      "calls": {
+        "attrgetter": 2,
+        "chain": 4,
+        "map": 9,
+        "complex": 1,
+        "_fsumprod": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "dft",
+      "short_name": "dft",
+      "line": 5225,
+      "end_line": 5246,
+      "physical_lines": 22,
+      "decision_estimate": 4,
+      "calls": {
+        "len": 1,
+        "range": 3,
+        "_complex_sumprod": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "idft",
+      "short_name": "idft",
+      "line": 5249,
+      "end_line": 5270,
+      "physical_lines": 22,
+      "decision_estimate": 4,
+      "calls": {
+        "len": 1,
+        "range": 3,
+        "_complex_sumprod": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "doublestarmap",
+      "short_name": "doublestarmap",
+      "line": 5273,
+      "end_line": 5288,
+      "physical_lines": 16,
+      "decision_estimate": 2,
+      "calls": {
+        "func": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_nth_prime_bounds",
+      "short_name": "_nth_prime_bounds",
+      "line": 5291,
+      "end_line": 5307,
+      "physical_lines": 17,
+      "decision_estimate": 4,
+      "calls": {
+        "log": 5
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "nth_prime",
+      "short_name": "nth_prime",
+      "line": 5310,
+      "end_line": 5333,
+      "physical_lines": 24,
+      "decision_estimate": 3,
+      "calls": {
+        "_nth_prime_bounds": 1,
+        "nth": 1,
+        "sieve": 1,
+        "ceil": 1,
+        "floor": 1,
+        "first_true": 1,
+        "count": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "argmin",
+      "short_name": "argmin",
+      "line": 5336,
+      "end_line": 5366,
+      "physical_lines": 31,
+      "decision_estimate": 2,
+      "calls": {
+        "map": 1,
+        "min": 1,
+        "enumerate": 1,
+        "itemgetter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "argmax",
+      "short_name": "argmax",
+      "line": 5369,
+      "end_line": 5394,
+      "physical_lines": 26,
+      "decision_estimate": 2,
+      "calls": {
+        "map": 1,
+        "max": 1,
+        "enumerate": 1,
+        "itemgetter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_extract_monotonic",
+      "short_name": "_extract_monotonic",
+      "line": 5397,
+      "end_line": 5411,
+      "physical_lines": 15,
+      "decision_estimate": 6,
+      "calls": {
+        "next": 1,
+        "islice": 1,
+        "ValueError": 1,
+        "IndexError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_extract_buffered",
+      "short_name": "_extract_buffered",
+      "line": 5414,
+      "end_line": 5433,
+      "physical_lines": 20,
+      "decision_estimate": 5,
+      "calls": {
+        "next": 1,
+        "islice": 1,
+        "IndexError": 1,
+        "buffer.pop": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "extract",
+      "short_name": "extract",
+      "line": 5436,
+      "end_line": 5465,
+      "physical_lines": 30,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 2,
+        "_extract_monotonic": 1,
+        "sorted": 1,
+        "zip": 1,
+        "count": 1,
+        "ValueError": 1,
+        "_extract_buffered": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.__init__",
+      "short_name": "__init__",
+      "line": 5478,
+      "end_line": 5480,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "iter": 1,
+        "Lock": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.__iter__",
+      "short_name": "__iter__",
+      "line": 5482,
+      "end_line": 5483,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.__next__",
+      "short_name": "__next__",
+      "line": 5485,
+      "end_line": 5487,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.send",
+      "short_name": "send",
+      "line": 5489,
+      "end_line": 5495,
+      "physical_lines": 7,
+      "decision_estimate": 1,
+      "calls": {
+        "self._iterator.send": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.throw",
+      "short_name": "throw",
+      "line": 5497,
+      "end_line": 5503,
+      "physical_lines": 7,
+      "decision_estimate": 1,
+      "calls": {
+        "self._iterator.throw": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "serialize.close",
+      "short_name": "close",
+      "line": 5505,
+      "end_line": 5511,
+      "physical_lines": 7,
+      "decision_estimate": 1,
+      "calls": {
+        "self._iterator.close": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "synchronized",
+      "short_name": "synchronized",
+      "line": 5514,
+      "end_line": 5540,
+      "physical_lines": 27,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "synchronized.inner",
+      "short_name": "inner",
+      "line": 5536,
+      "end_line": 5538,
+      "physical_lines": 3,
+      "decision_estimate": 1,
+      "calls": {
+        "func": 1,
+        "serialize": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "concurrent_tee",
+      "short_name": "concurrent_tee",
+      "line": 5543,
+      "end_line": 5563,
+      "physical_lines": 21,
+      "decision_estimate": 4,
+      "calls": {
+        "_concurrent_tee": 2,
+        "range": 1,
+        "result.append": 1,
+        "tuple": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_concurrent_tee.__init__",
+      "short_name": "__init__",
+      "line": 5569,
+      "end_line": 5577,
+      "physical_lines": 9,
+      "decision_estimate": 2,
+      "calls": {
+        "isinstance": 1,
+        "iter": 1,
+        "Lock": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_concurrent_tee.__iter__",
+      "short_name": "__iter__",
+      "line": 5579,
+      "end_line": 5580,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {},
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_concurrent_tee.__next__",
+      "short_name": "__next__",
+      "line": 5582,
+      "end_line": 5590,
+      "physical_lines": 9,
+      "decision_estimate": 3,
+      "calls": {
+        "next": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "subfactorial",
+      "short_name": "subfactorial",
+      "line": 5593,
+      "end_line": 5616,
+      "physical_lines": 24,
+      "decision_estimate": 3,
+      "calls": {
+        "range": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_full_period_lcg",
+      "short_name": "_full_period_lcg",
+      "line": 5619,
+      "end_line": 5640,
+      "physical_lines": 22,
+      "decision_estimate": 5,
+      "calls": {
+        "n.bit_length": 1,
+        "randrange": 4,
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "_random_ordered_indices",
+      "short_name": "_random_ordered_indices",
+      "line": 5643,
+      "end_line": 5651,
+      "physical_lines": 9,
+      "decision_estimate": 3,
+      "calls": {
+        "range": 1,
+        "_full_period_lcg": 1,
+        "map": 1,
+        "batched": 1,
+        "shuffle": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/more.py",
+      "name": "random_ordered_range",
+      "short_name": "random_ordered_range",
+      "line": 5654,
+      "end_line": 5659,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "range": 1,
+        "len": 1,
+        "_random_ordered_indices": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "take",
+      "short_name": "take",
+      "line": 113,
+      "end_line": 126,
+      "physical_lines": 14,
+      "decision_estimate": 1,
+      "calls": {
+        "list": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "tabulate",
+      "short_name": "tabulate",
+      "line": 129,
+      "end_line": 144,
+      "physical_lines": 16,
+      "decision_estimate": 1,
+      "calls": {
+        "map": 1,
+        "count": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "tail",
+      "short_name": "tail",
+      "line": 147,
+      "end_line": 160,
+      "physical_lines": 14,
+      "decision_estimate": 2,
+      "calls": {
+        "len": 1,
+        "iter": 1,
+        "deque": 1,
+        "islice": 1,
+        "max": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "consume",
+      "short_name": "consume",
+      "line": 163,
+      "end_line": 200,
+      "physical_lines": 38,
+      "decision_estimate": 2,
+      "calls": {
+        "deque": 1,
+        "next": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "nth",
+      "short_name": "nth",
+      "line": 203,
+      "end_line": 213,
+      "physical_lines": 11,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "all_equal",
+      "short_name": "all_equal",
+      "line": 216,
+      "end_line": 239,
+      "physical_lines": 24,
+      "decision_estimate": 3,
+      "calls": {
+        "groupby": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "quantify",
+      "short_name": "quantify",
+      "line": 242,
+      "end_line": 251,
+      "physical_lines": 10,
+      "decision_estimate": 1,
+      "calls": {
+        "sum": 1,
+        "map": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "pad_none",
+      "short_name": "pad_none",
+      "line": 254,
+      "end_line": 265,
+      "physical_lines": 12,
+      "decision_estimate": 1,
+      "calls": {
+        "chain": 1,
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "ncycles",
+      "short_name": "ncycles",
+      "line": 271,
+      "end_line": 278,
+      "physical_lines": 8,
+      "decision_estimate": 1,
+      "calls": {
+        "chain.from_iterable": 1,
+        "repeat": 1,
+        "tuple": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "dotproduct",
+      "short_name": "dotproduct",
+      "line": 281,
+      "end_line": 291,
+      "physical_lines": 11,
+      "decision_estimate": 1,
+      "calls": {
+        "sum": 1,
+        "map": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "flatten",
+      "short_name": "flatten",
+      "line": 301,
+      "end_line": 310,
+      "physical_lines": 10,
+      "decision_estimate": 1,
+      "calls": {
+        "chain.from_iterable": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "repeatfunc",
+      "short_name": "repeatfunc",
+      "line": 313,
+      "end_line": 337,
+      "physical_lines": 25,
+      "decision_estimate": 2,
+      "calls": {
+        "starmap": 2,
+        "repeat": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "pairwise",
+      "short_name": "pairwise",
+      "line": 340,
+      "end_line": 347,
+      "physical_lines": 8,
+      "decision_estimate": 1,
+      "calls": {
+        "itertools_pairwise": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "grouper",
+      "short_name": "grouper",
+      "line": 350,
+      "end_line": 388,
+      "physical_lines": 39,
+      "decision_estimate": 1,
+      "calls": {
+        "iter": 1,
+        "zip_longest": 1,
+        "zip": 2,
+        "ValueError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "roundrobin",
+      "short_name": "roundrobin",
+      "line": 391,
+      "end_line": 406,
+      "physical_lines": 16,
+      "decision_estimate": 2,
+      "calls": {
+        "map": 2,
+        "range": 1,
+        "len": 1,
+        "cycle": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "partition",
+      "short_name": "partition",
+      "line": 409,
+      "end_line": 448,
+      "physical_lines": 40,
+      "decision_estimate": 2,
+      "calls": {
+        "iter": 1,
+        "deque": 2,
+        "gen": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "partition.gen",
+      "short_name": "gen",
+      "line": 436,
+      "end_line": 446,
+      "physical_lines": 11,
+      "decision_estimate": 5,
+      "calls": {
+        "queue.popleft": 1,
+        "append_true if pred(value) else append_false": 1,
+        "pred": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "powerset",
+      "short_name": "powerset",
+      "line": 451,
+      "end_line": 469,
+      "physical_lines": 19,
+      "decision_estimate": 2,
+      "calls": {
+        "list": 1,
+        "chain.from_iterable": 1,
+        "combinations": 1,
+        "range": 1,
+        "len": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "unique_everseen",
+      "short_name": "unique_everseen",
+      "line": 472,
+      "end_line": 505,
+      "physical_lines": 34,
+      "decision_estimate": 5,
+      "calls": {
+        "set": 1,
+        "filterfalse": 1,
+        "seen.add": 2,
+        "key": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "unique_justseen",
+      "short_name": "unique_justseen",
+      "line": 508,
+      "end_line": 520,
+      "physical_lines": 13,
+      "decision_estimate": 2,
+      "calls": {
+        "map": 3,
+        "itemgetter": 2,
+        "groupby": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "unique",
+      "short_name": "unique",
+      "line": 523,
+      "end_line": 540,
+      "physical_lines": 18,
+      "decision_estimate": 1,
+      "calls": {
+        "sorted": 1,
+        "unique_justseen": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "iter_except",
+      "short_name": "iter_except",
+      "line": 543,
+      "end_line": 565,
+      "physical_lines": 23,
+      "decision_estimate": 3,
+      "calls": {
+        "suppress": 1,
+        "first": 1,
+        "function": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "first_true",
+      "short_name": "first_true",
+      "line": 568,
+      "end_line": 585,
+      "physical_lines": 18,
+      "decision_estimate": 1,
+      "calls": {
+        "next": 1,
+        "filter": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "random_product",
+      "short_name": "random_product",
+      "line": 588,
+      "end_line": 605,
+      "physical_lines": 18,
+      "decision_estimate": 1,
+      "calls": {
+        "tuple": 2,
+        "map": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "random_permutation",
+      "short_name": "random_permutation",
+      "line": 608,
+      "end_line": 623,
+      "physical_lines": 16,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 2,
+        "len": 1,
+        "sample": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "random_combination",
+      "short_name": "random_combination",
+      "line": 626,
+      "end_line": 639,
+      "physical_lines": 14,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 2,
+        "len": 1,
+        "sorted": 1,
+        "sample": 1,
+        "range": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "random_combination_with_replacement",
+      "short_name": "random_combination_with_replacement",
+      "line": 642,
+      "end_line": 656,
+      "physical_lines": 15,
+      "decision_estimate": 3,
+      "calls": {
+        "tuple": 2,
+        "len": 1,
+        "sorted": 1,
+        "randrange": 1,
+        "range": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "nth_combination",
+      "short_name": "nth_combination",
+      "line": 659,
+      "end_line": 690,
+      "physical_lines": 32,
+      "decision_estimate": 5,
+      "calls": {
+        "tuple": 2,
+        "len": 1,
+        "comb": 1,
+        "result.append": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "prepend",
+      "short_name": "prepend",
+      "line": 693,
+      "end_line": 705,
+      "physical_lines": 13,
+      "decision_estimate": 1,
+      "calls": {
+        "chain": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "convolve",
+      "short_name": "convolve",
+      "line": 708,
+      "end_line": 749,
+      "physical_lines": 42,
+      "decision_estimate": 2,
+      "calls": {
+        "tuple": 1,
+        "len": 1,
+        "deque": 1,
+        "chain": 1,
+        "repeat": 1,
+        "window.append": 1,
+        "_sumprod": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "before_and_after",
+      "short_name": "before_and_after",
+      "line": 752,
+      "end_line": 768,
+      "physical_lines": 17,
+      "decision_estimate": 1,
+      "calls": {
+        "tee": 1,
+        "compress": 1,
+        "takewhile": 1,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "triplewise",
+      "short_name": "triplewise",
+      "line": 771,
+      "end_line": 784,
+      "physical_lines": 14,
+      "decision_estimate": 1,
+      "calls": {
+        "tee": 1,
+        "next": 3,
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_sliding_window_islice",
+      "short_name": "_sliding_window_islice",
+      "line": 787,
+      "end_line": 792,
+      "physical_lines": 6,
+      "decision_estimate": 2,
+      "calls": {
+        "tee": 1,
+        "enumerate": 1,
+        "next": 1,
+        "islice": 1,
+        "zip": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_sliding_window_deque",
+      "short_name": "_sliding_window_deque",
+      "line": 795,
+      "end_line": 801,
+      "physical_lines": 7,
+      "decision_estimate": 2,
+      "calls": {
+        "iter": 1,
+        "deque": 1,
+        "islice": 1,
+        "window.append": 1,
+        "tuple": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "sliding_window",
+      "short_name": "sliding_window",
+      "line": 804,
+      "end_line": 826,
+      "physical_lines": 23,
+      "decision_estimate": 5,
+      "calls": {
+        "_sliding_window_deque": 1,
+        "_sliding_window_islice": 1,
+        "pairwise": 1,
+        "zip": 1,
+        "ValueError": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "subslices",
+      "short_name": "subslices",
+      "line": 829,
+      "end_line": 840,
+      "physical_lines": 12,
+      "decision_estimate": 1,
+      "calls": {
+        "list": 1,
+        "starmap": 1,
+        "combinations": 1,
+        "range": 1,
+        "len": 1,
+        "map": 1,
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "polynomial_from_roots",
+      "short_name": "polynomial_from_roots",
+      "line": 843,
+      "end_line": 862,
+      "physical_lines": 20,
+      "decision_estimate": 2,
+      "calls": {
+        "list": 1,
+        "convolve": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "iter_index",
+      "short_name": "iter_index",
+      "line": 865,
+      "end_line": 908,
+      "physical_lines": 44,
+      "decision_estimate": 7,
+      "calls": {
+        "getattr": 1,
+        "islice": 1,
+        "enumerate": 1,
+        "len": 1,
+        "suppress": 1,
+        "seq_index": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "sieve",
+      "short_name": "sieve",
+      "line": 911,
+      "end_line": 929,
+      "physical_lines": 19,
+      "decision_estimate": 3,
+      "calls": {
+        "bytearray": 1,
+        "iter_index": 3,
+        "isqrt": 1,
+        "bytes": 1,
+        "len": 1,
+        "range": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_batched",
+      "short_name": "_batched",
+      "line": 932,
+      "end_line": 949,
+      "physical_lines": 18,
+      "decision_estimate": 5,
+      "calls": {
+        "ValueError": 2,
+        "iter": 1,
+        "tuple": 1,
+        "islice": 1,
+        "len": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "batched",
+      "short_name": "batched",
+      "line": 955,
+      "end_line": 956,
+      "physical_lines": 2,
+      "decision_estimate": 1,
+      "calls": {
+        "itertools_batched": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "transpose",
+      "short_name": "transpose",
+      "line": 963,
+      "end_line": 972,
+      "physical_lines": 10,
+      "decision_estimate": 1,
+      "calls": {
+        "zip": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_is_scalar",
+      "short_name": "_is_scalar",
+      "line": 975,
+      "end_line": 981,
+      "physical_lines": 7,
+      "decision_estimate": 2,
+      "calls": {
+        "iter": 1,
+        "isinstance": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_flatten_tensor",
+      "short_name": "_flatten_tensor",
+      "line": 984,
+      "end_line": 995,
+      "physical_lines": 12,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 1,
+        "next": 1,
+        "chain": 1,
+        "_is_scalar": 1,
+        "chain.from_iterable": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "reshape",
+      "short_name": "reshape",
+      "line": 998,
+      "end_line": 1036,
+      "physical_lines": 39,
+      "decision_estimate": 2,
+      "calls": {
+        "isinstance": 1,
+        "batched": 1,
+        "chain.from_iterable": 1,
+        "_flatten_tensor": 1,
+        "reduce": 1,
+        "reversed": 1,
+        "islice": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "matmul",
+      "short_name": "matmul",
+      "line": 1039,
+      "end_line": 1051,
+      "physical_lines": 13,
+      "decision_estimate": 1,
+      "calls": {
+        "len": 1,
+        "batched": 1,
+        "starmap": 1,
+        "product": 1,
+        "transpose": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_factor_pollard",
+      "short_name": "_factor_pollard",
+      "line": 1054,
+      "end_line": 1067,
+      "physical_lines": 14,
+      "decision_estimate": 4,
+      "calls": {
+        "range": 1,
+        "gcd": 1,
+        "ValueError": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "factor",
+      "short_name": "factor",
+      "line": 1073,
+      "end_line": 1103,
+      "physical_lines": 31,
+      "decision_estimate": 8,
+      "calls": {
+        "is_prime": 1,
+        "primes.append": 1,
+        "_factor_pollard": 1,
+        "sorted": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "polynomial_eval",
+      "short_name": "polynomial_eval",
+      "line": 1106,
+      "end_line": 1126,
+      "physical_lines": 21,
+      "decision_estimate": 2,
+      "calls": {
+        "len": 1,
+        "type(x)": 1,
+        "type": 1,
+        "map": 1,
+        "repeat": 1,
+        "reversed": 1,
+        "range": 1,
+        "_sumprod": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "sum_of_squares",
+      "short_name": "sum_of_squares",
+      "line": 1129,
+      "end_line": 1137,
+      "physical_lines": 9,
+      "decision_estimate": 1,
+      "calls": {
+        "_sumprod": 1,
+        "tee": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "polynomial_derivative",
+      "short_name": "polynomial_derivative",
+      "line": 1140,
+      "end_line": 1156,
+      "physical_lines": 17,
+      "decision_estimate": 1,
+      "calls": {
+        "len": 1,
+        "reversed": 1,
+        "range": 1,
+        "list": 1,
+        "map": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "totient",
+      "short_name": "totient",
+      "line": 1159,
+      "end_line": 1180,
+      "physical_lines": 22,
+      "decision_estimate": 2,
+      "calls": {
+        "set": 1,
+        "factor": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_shift_to_odd",
+      "short_name": "_shift_to_odd",
+      "line": 1200,
+      "end_line": 1205,
+      "physical_lines": 6,
+      "decision_estimate": 3,
+      "calls": {
+        "(n - 1 ^ n).bit_length": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_strong_probable_prime",
+      "short_name": "_strong_probable_prime",
+      "line": 1208,
+      "end_line": 1222,
+      "physical_lines": 15,
+      "decision_estimate": 7,
+      "calls": {
+        "_shift_to_odd": 1,
+        "pow": 1,
+        "range": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "is_prime",
+      "short_name": "is_prime",
+      "line": 1230,
+      "end_line": 1275,
+      "physical_lines": 46,
+      "decision_estimate": 12,
+      "calls": {
+        "_private_randrange": 1,
+        "range": 1,
+        "all": 1,
+        "_strong_probable_prime": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "loops",
+      "short_name": "loops",
+      "line": 1278,
+      "end_line": 1289,
+      "physical_lines": 12,
+      "decision_estimate": 1,
+      "calls": {
+        "repeat": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "multinomial",
+      "short_name": "multinomial",
+      "line": 1292,
+      "end_line": 1334,
+      "physical_lines": 43,
+      "decision_estimate": 1,
+      "calls": {
+        "prod": 1,
+        "map": 1,
+        "accumulate": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_running_median_minheap_and_maxheap",
+      "short_name": "_running_median_minheap_and_maxheap",
+      "line": 1337,
+      "end_line": 1350,
+      "physical_lines": 14,
+      "decision_estimate": 2,
+      "calls": {
+        "suppress": 1,
+        "heappush_max": 1,
+        "heappushpop": 1,
+        "read": 2,
+        "heappush": 1,
+        "heappushpop_max": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_running_median_minheap_only",
+      "short_name": "_running_median_minheap_only",
+      "line": 1353,
+      "end_line": 1366,
+      "physical_lines": 14,
+      "decision_estimate": 2,
+      "calls": {
+        "suppress": 1,
+        "heappush": 2,
+        "heappushpop": 2,
+        "read": 2
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_running_median_windowed",
+      "short_name": "_running_median_windowed",
+      "line": 1369,
+      "end_line": 1385,
+      "physical_lines": 17,
+      "decision_estimate": 4,
+      "calls": {
+        "deque": 1,
+        "window.append": 1,
+        "insort": 1,
+        "len": 2,
+        "bisect_left": 1,
+        "window.popleft": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "running_median",
+      "short_name": "running_median",
+      "line": 1388,
+      "end_line": 1422,
+      "physical_lines": 35,
+      "decision_estimate": 4,
+      "calls": {
+        "iter": 1,
+        "_index": 1,
+        "ValueError": 1,
+        "_running_median_windowed": 1,
+        "_running_median_minheap_only": 1,
+        "_running_median_minheap_and_maxheap": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_windowed_running_mean",
+      "short_name": "_windowed_running_mean",
+      "line": 1425,
+      "end_line": 1433,
+      "physical_lines": 9,
+      "decision_estimate": 3,
+      "calls": {
+        "deque": 1,
+        "window.append": 1,
+        "len": 2,
+        "window.popleft": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "running_mean",
+      "short_name": "running_mean",
+      "line": 1436,
+      "end_line": 1467,
+      "physical_lines": 32,
+      "decision_estimate": 3,
+      "calls": {
+        "iter": 1,
+        "map": 1,
+        "accumulate": 1,
+        "count": 1,
+        "_index": 1,
+        "ValueError": 1,
+        "_windowed_running_mean": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_windowed_running_min",
+      "short_name": "_windowed_running_min",
+      "line": 1470,
+      "end_line": 1482,
+      "physical_lines": 13,
+      "decision_estimate": 6,
+      "calls": {
+        "deque": 1,
+        "enumerate": 1,
+        "s.popleft": 1,
+        "s.pop": 1,
+        "s.append": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "running_min",
+      "short_name": "running_min",
+      "line": 1485,
+      "end_line": 1513,
+      "physical_lines": 29,
+      "decision_estimate": 3,
+      "calls": {
+        "iter": 1,
+        "accumulate": 1,
+        "_index": 1,
+        "ValueError": 1,
+        "_windowed_running_min": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "_windowed_running_max",
+      "short_name": "_windowed_running_max",
+      "line": 1516,
+      "end_line": 1528,
+      "physical_lines": 13,
+      "decision_estimate": 6,
+      "calls": {
+        "deque": 1,
+        "enumerate": 1,
+        "s.popleft": 1,
+        "s.pop": 1,
+        "s.append": 1
+      },
+      "has_docstring": false
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "running_max",
+      "short_name": "running_max",
+      "line": 1531,
+      "end_line": 1559,
+      "physical_lines": 29,
+      "decision_estimate": 3,
+      "calls": {
+        "iter": 1,
+        "accumulate": 1,
+        "_index": 1,
+        "ValueError": 1,
+        "_windowed_running_max": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "running_statistics",
+      "short_name": "running_statistics",
+      "line": 1571,
+      "end_line": 1597,
+      "physical_lines": 27,
+      "decision_estimate": 3,
+      "calls": {
+        "_index": 1,
+        "tee": 1,
+        "map": 1,
+        "count": 1,
+        "chain": 1,
+        "range": 1,
+        "repeat": 1,
+        "running_min": 1,
+        "running_median": 1,
+        "running_max": 1,
+        "running_mean": 1
+      },
+      "has_docstring": true
+    },
+    {
+      "file": "more_itertools/recipes.py",
+      "name": "random_derangement",
+      "short_name": "random_derangement",
+      "line": 1601,
+      "end_line": 1617,
+      "physical_lines": 17,
+      "decision_estimate": 5,
+      "calls": {
+        "tuple": 2,
+        "len": 3,
+        "IndexError": 1,
+        "list": 1,
+        "range": 1,
+        "shuffle": 1,
+        "any": 1,
+        "map": 1,
+        "itemgetter(*perm)": 1,
+        "itemgetter": 1
+      },
+      "has_docstring": true
+    }
+  ],
+  "method": "AST；物理行数包含注释与 docstring；决策点是语法估计；calls 是调用表达式，不保证运行时绑定。",
+  "repository_practices": {
+    "readme_present": true,
+    "license_present": true,
+    "pyproject_present": true,
+    "test_files": 2,
+    "ci_workflows": [
+      "python-app.yml"
+    ],
+    "interpretation": "仅核实文档、许可证、测试文件和 CI 配置的存在；不等于审计其内容或认证项目质量。"
+  }
+}

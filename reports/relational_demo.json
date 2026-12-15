@@ -1,0 +1,69 @@
+{
+  "sample_size": 30,
+  "selected_author": "Bo Bayles",
+  "rows": [
+    [
+      "004e0dfddbedc2aa40f1670a9b7a21345d745bcd",
+      "Bo Bayles"
+    ],
+    [
+      "005015a02008f78458daec095102343169234867",
+      "Bo Bayles"
+    ],
+    [
+      "005902b8cf40b83efac73826fe4eeb3219044f6b",
+      "Bo Bayles"
+    ],
+    [
+      "006534ad430888f35a85247703334f6fce527021",
+      "Bo Bayles"
+    ],
+    [
+      "00a00cb79c9f7edcc5e934fe3180db3b69f5231f",
+      "Bo Bayles"
+    ],
+    [
+      "012c3d1b61d6080d3a5805a641cde45869b5319a",
+      "Bo Bayles"
+    ],
+    [
+      "01a92372084b994edcdbe19301b85e616cb93380",
+      "Bo Bayles"
+    ],
+    [
+      "01aace0a4162e09c8a044fab5a2c22fb5788a32e",
+      "Bo Bayles"
+    ],
+    [
+      "01bad18b0a6a15ef1119c0dfc84b3afd930b54eb",
+      "Bo Bayles"
+    ],
+    [
+      "01d140fde37b660410f62e8a773382f92453ea45",
+      "Bo Bayles"
+    ],
+    [
+      "020a6deea51d0f5d3e9fbbde7445f57deb325909",
+      "Bo Bayles"
+    ],
+    [
+      "02103ce97f9b9e67ff8af5b74a561ef6e83e593c",
+      "Bo Bayles"
+    ],
+    [
+      "025f0ef5a418d44909a26baeadf11c2fedf63009",
+      "Bo Bayles"
+    ],
+    [
+      "02618a347fae90929a4a0f20570d93314498ab52",
+      "Bo Bayles"
+    ],
+    [
+      "02699f292609b97f7fe1ec951bea0f9989d00427",
+      "Bo Bayles"
+    ]
+  ],
+  "sql_equivalent": true,
+  "operation": "选择 select → 投影 project → collect",
+  "note": "演示表固定取 SHA 排序前 30 条，不代表贡献排行。"
+}

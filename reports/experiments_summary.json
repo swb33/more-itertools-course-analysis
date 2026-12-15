@@ -1,0 +1,52 @@
+{
+  "source_commit": "08dca284ba5446a026afdc34067b658f9da989eb",
+  "target_version": "11.2.1",
+  "functional_total": 777,
+  "functional_passed": 777,
+  "historical_reproduced": 2,
+  "trace_events": 50,
+  "symbolic": [
+    {
+      "target": "chunk_count",
+      "command": [
+        "crosshair",
+        "check",
+        "osslab.contracts.chunk_count",
+        "--analysis_kind=icontract",
+        "--per_condition_timeout=5",
+        "--report_all"
+      ],
+      "returncode": 0,
+      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:7: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:8: info: Confirmed over all paths.\n",
+      "status": "confirmed_in_model"
+    },
+    {
+      "target": "wrong_chunk_count",
+      "command": [
+        "crosshair",
+        "check",
+        "osslab.contracts.wrong_chunk_count",
+        "--analysis_kind=icontract",
+        "--per_condition_timeout=5",
+        "--report_all"
+      ],
+      "returncode": 1,
+      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:24: error: false when calling wrong_chunk_count(1, 2) (which returns 0)\n",
+      "status": "counterexample"
+    },
+    {
+      "target": "checked_chunked",
+      "command": [
+        "crosshair",
+        "check",
+        "osslab.contracts.checked_chunked",
+        "--analysis_kind=icontract",
+        "--per_condition_timeout=5",
+        "--report_all"
+      ],
+      "returncode": 0,
+      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:15: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:16: info: Confirmed over all paths.\n",
+      "status": "confirmed_in_model"
+    }
+  ]
+}

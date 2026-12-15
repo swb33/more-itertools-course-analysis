@@ -1,0 +1,73 @@
+diff --git a/more_itertools/more.py b/more_itertools/more.py
+index 9c56ab3..113a9ee 100755
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -461,12 +461,24 @@ class peekable:
+ 
+         # If either the start or stop index is negative, we'll need to cache
+         # the rest of the iterable in order to slice from the right side.
+-        if (start < 0) or (stop < 0):
++        # When step < 0 and stop is None, the slice stops at index 0 rather than
++        # indexing from the right, so only items up to start must be cached.
++        has_negative_index = (
++            (index.start is not None and index.start < 0)
++            or (index.stop is not None and index.stop < 0)
++            or (step < 0 and index.start is None)
++        )
++        if has_negative_index:
+             self._cache.extend(self._it)
+         # Otherwise we'll need to find the rightmost index and cache to that
+         # point.
+         else:
+-            n = min(max(start, stop) + 1, maxsize)
++            rightmost = (
++                start
++                if (step < 0 and index.stop is None)
++                else max(start, stop)
++            )
++            n = min(rightmost + 1, maxsize)
+             cache_len = len(self._cache)
+             if n >= cache_len:
+                 self._cache.extend(islice(self._it, n - cache_len))
+diff --git a/tests/test_more.py b/tests/test_more.py
+index 9ecdd06..a9f752f 100644
+--- a/tests/test_more.py
++++ b/tests/test_more.py
+@@ -340,6 +340,37 @@ class PeekableTests(PeekableMixinTests, TestCase):
+         self.assertEqual(old_cache, list(p._cache))
+         self.assertEqual(list(p), list(iterable))
+ 
++    def test_slicing_negative_step_omitted_stop(self):
++        it = iter(range(100))
++        p = mi.peekable(it)
++        self.assertEqual(p[5::-1], [5, 4, 3, 2, 1, 0])
++        self.assertEqual(len(p._cache), 6)
++        self.assertEqual(next(p), 0)
++
++    def test_slicing_negative_step_omitted_stop_read_bound(self):
++        seen = []
++
++        def guarded_source():
++            for value in count():
++                if len(seen) == 6:
++                    raise AssertionError(
++                        'source read past reverse-slice boundary'
++                    )
++                seen.append(value)
++                yield value
++
++        p = mi.peekable(guarded_source())
++        self.assertEqual(p[2], 2)
++        self.assertEqual(seen, [0, 1, 2])
++
++        self.assertEqual(p[5::-2], [5, 3, 1])
++        self.assertEqual(seen, list(range(6)))
++        self.assertEqual(p[5::-1], [5, 4, 3, 2, 1, 0])
++        self.assertEqual(seen, list(range(6)))
++
++        self.assertEqual(list(islice(p, 6)), list(range(6)))
++        self.assertEqual(seen, list(range(6)))
++
+     # prepend() behavior tests
+ 
+     def test_prepend(self):

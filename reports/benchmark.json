@@ -1,0 +1,50 @@
+[
+  {
+    "length": 1000,
+    "mode": "streaming",
+    "median_seconds": 2.5399960577487946e-05,
+    "peak_python_bytes": 11888,
+    "repeats": 5,
+    "answer": 499500
+  },
+  {
+    "length": 1000,
+    "mode": "materialized",
+    "median_seconds": 2.3800006601959467e-05,
+    "peak_python_bytes": 33288,
+    "repeats": 5,
+    "answer": 499500
+  },
+  {
+    "length": 10000,
+    "mode": "streaming",
+    "median_seconds": 0.00021029997151345015,
+    "peak_python_bytes": 11600,
+    "repeats": 5,
+    "answer": 49995000
+  },
+  {
+    "length": 10000,
+    "mode": "materialized",
+    "median_seconds": 0.00019779999274760485,
+    "peak_python_bytes": 397904,
+    "repeats": 5,
+    "answer": 49995000
+  },
+  {
+    "length": 100000,
+    "mode": "streaming",
+    "median_seconds": 0.002029299968853593,
+    "peak_python_bytes": 11636,
+    "repeats": 5,
+    "answer": 4999950000
+  },
+  {
+    "length": 100000,
+    "mode": "materialized",
+    "median_seconds": 0.002405300037935376,
+    "peak_python_bytes": 4043472,
+    "repeats": 5,
+    "answer": 4999950000
+  }
+]

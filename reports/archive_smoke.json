@@ -1,0 +1,14 @@
+{
+  "archive_offline_restore_exit_code": 0,
+  "source_restored_from_bundle": true,
+  "validation": {
+    "project_tests_exit_code": 0,
+    "project_test_count": 28,
+    "target_tests_exit_code": 0,
+    "project_line_coverage_percent": 76.35,
+    "project_branch_coverage_percent": 64.89,
+    "target_line_coverage_percent": 18.76,
+    "target_branch_coverage_percent": 4.64
+  },
+  "note": "在新目录解压提交包，由 bundle 还原源码；复用已安装 Python 环境，分析阶段无网络请求。"
+}

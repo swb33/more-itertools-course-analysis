@@ -1,0 +1,120 @@
+{
+  "generated_at": "2026-11-01T14:15:55.964463+00:00",
+  "files": [
+    {
+      "path": "data/raw/community.json",
+      "sha256": "3387cdf4042dcdac18afe216d6a9c1e4bc71a96f86ec060f181fa34ecd9e9382",
+      "bytes": 473981
+    },
+    {
+      "path": "data/raw/git_history.json",
+      "sha256": "12613508c39037d66ecb71f8a84ee18b30dcc0697d35ac136e2c291a099bda9b",
+      "bytes": 1048898
+    },
+    {
+      "path": "data/raw/github/issues_page_1.json",
+      "sha256": "b936cb343d651d0049119f67267deb1ad334bdb12995d3ad7e2dcaf4328c95cf",
+      "bytes": 566395
+    },
+    {
+      "path": "data/raw/github/issues_page_2.json",
+      "sha256": "3748ed03ca3e6924973a6910a24e3b62884361a55ce9a0351318ee0d3bfaff15",
+      "bytes": 549652
+    },
+    {
+      "path": "data/raw/github/issues_page_3.json",
+      "sha256": "2514df77326de0296af0e9083585c304ea4e5ac89674c6564d333fa41b7983b9",
+      "bytes": 537948
+    },
+    {
+      "path": "data/raw/github/issues_page_4.json",
+      "sha256": "92a8cae935d15107986ee69f997936473c77d3dbb0383084a4973844e74babf0",
+      "bytes": 537881
+    },
+    {
+      "path": "data/raw/github/releases.json",
+      "sha256": "af78a94f3b77feec562aa8cc5ae36afd2345d004831f0a545172e7c6d1d3d5ce",
+      "bytes": 297419
+    },
+    {
+      "path": "data/raw/github/repository.json",
+      "sha256": "4b53adefe4bd1acbe93ff200c0f010f6442a70f8ee654d6b965738da507a7962",
+      "bytes": 8103
+    },
+    {
+      "path": "evidence/2020_dism.txt",
+      "sha256": "5f9b49d70021da08232be06a971112bd0fde2f0099dbb46be655c83f2af1f324",
+      "bytes": 1099
+    },
+    {
+      "path": "evidence/2020_tender.txt",
+      "sha256": "2e2cef2fd052d4b4c5209cb93d369ffd45f808c4b613cb479be97f98b5ff21d7",
+      "bytes": 314
+    },
+    {
+      "path": "evidence/2022_topics.txt",
+      "sha256": "d0088a3fb85bc8c79d59b7cfcbc02c8234b01df76b579c486367fc2466be5147",
+      "bytes": 1408
+    },
+    {
+      "path": "evidence/2024_holidays.txt",
+      "sha256": "d5c26a9dd4abae8af7ea1cba2f029cf97e27262fe62080599c4d4462b5baab39",
+      "bytes": 773
+    },
+    {
+      "path": "evidence/2024_pytest.txt",
+      "sha256": "7ddb9a8e228200ea3079ee1d2151ebdccbea8699aeeb1a00af3b8b69b9800b6d",
+      "bytes": 3508
+    },
+    {
+      "path": "evidence/2025_flask.txt",
+      "sha256": "a4fc00c6b821a662e9f5015a0a24ebc937f940f86cad37fe459fdb36ceac3763",
+      "bytes": 6296
+    },
+    {
+      "path": "evidence/2025_requests.txt",
+      "sha256": "18e16d77988fc429a1315d2044aab70f2874d6a253361dd26e07009694a8aaee",
+      "bytes": 12154
+    },
+    {
+      "path": "evidence/2025_rocketmq.txt",
+      "sha256": "ea8f94a23b280cd51a1ad0896f1312734a67d1a515149abf920d363d7da2fa43",
+      "bytes": 4353
+    },
+    {
+      "path": "evidence/course_outline.txt",
+      "sha256": "0b10162046bc57474a0146dec878a88ff9ae737de715455507259a3f5db3ba2b",
+      "bytes": 4613
+    },
+    {
+      "path": "evidence/pr_1269.patch",
+      "sha256": "75828766abdb64978ac6f98eacb051bb478295600e98fc949b704c8f6121e03f",
+      "bytes": 1582
+    },
+    {
+      "path": "evidence/pr_1322.patch",
+      "sha256": "3b38315a3fd28cdf7718b13056ea14d752b85f141e23a00ab48cc58d4d9278c6",
+      "bytes": 2866
+    },
+    {
+      "path": "evidence/sources.json",
+      "sha256": "5641f15d98115c17048c5c0a905110d88c1c3493845844fdd0aa0b3480b67669",
+      "bytes": 1397
+    },
+    {
+      "path": "vendor/lolviz-LICENSE.txt",
+      "sha256": "097c44cf5883df09c9efc17f6efdd4a379c93194733639e8b2eaec02c59941f4",
+      "bytes": 1512
+    },
+    {
+      "path": "vendor/wheels/lolviz-1.4.4-py3-none-any.whl",
+      "sha256": "463d7b57b7027a87f8b074ee05fccbb4b6230952d46315d0bd0da314f21c212d",
+      "bytes": 9811
+    },
+    {
+      "path": "upstream/more-itertools.bundle",
+      "sha256": "55d8149717ea447f7429d57f8608a4b554d12ca8bc86c6ad983f5c1b96e7b7dd",
+      "bytes": 3038632
+    }
+  ]
+}

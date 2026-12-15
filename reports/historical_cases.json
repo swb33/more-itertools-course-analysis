@@ -1,0 +1,59 @@
+[
+  {
+    "pr": 1322,
+    "url": "https://github.com/more-itertools/more-itertools/pull/1322",
+    "title": "负步长切片不必要地消耗全部输入",
+    "revisions": {
+      "before": "4aeb4338ae1407d8da9723e86da99efeb446f719",
+      "after": "69dbc3392928afe1cc892a387bf0e721522f21c2"
+    },
+    "method": "提取修复前后同名类 AST，在相同 Python 运行时及固定版模块依赖命名空间执行；不等同完整旧环境安装。",
+    "before": {
+      "slice": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "consumed": 10000,
+      "cache_length": 10000
+    },
+    "after": {
+      "slice": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "consumed": 4,
+      "cache_length": 4
+    },
+    "reproduced": true
+  },
+  {
+    "pr": 1269,
+    "url": "https://github.com/more-itertools/more-itertools/pull/1269",
+    "title": "零长度缓存时 peek 丢失元素",
+    "revisions": {
+      "before": "1da45ae4b61a832ed080f08a8833784aad0a9534",
+      "after": "b5e3886a37209bb880f17d82fbf4ba00ece0e41e"
+    },
+    "method": "提取修复前后同名类 AST，在相同 Python 运行时及固定版模块依赖命名空间执行；不等同完整旧环境安装。",
+    "before": {
+      "peek": 1,
+      "remaining": [
+        2,
+        3
+      ]
+    },
+    "after": {
+      "peek": 1,
+      "remaining": [
+        1,
+        2,
+        3
+      ]
+    },
+    "reproduced": true
+  }
+]
