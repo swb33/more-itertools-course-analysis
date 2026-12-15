@@ -3,6 +3,7 @@ from __future__ import annotations
 import html
 import json
 import platform
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -17,7 +18,10 @@ def table(headers, rows):
 
 
 def figure(name, caption):
-    return f'<figure><img loading="lazy" src="figures/{name}.png" alt="{html.escape(caption)}"><figcaption>{html.escape(caption)}</figcaption></figure>'
+    match = re.match(r'图\s*(\d+)[.-](\d+)\s+(.+)', caption)
+    label = f'图{match[1]}.{match[2]}  {match[3]}' if match else caption
+    title = html.escape(label).replace('  ', '&#160;&#160;', 1)
+    return f'<figure><img loading="lazy" src="figures/{name}.png" alt="{html.escape(label)}"><figcaption>{title}</figcaption></figure>'
 
 
 def build(stats, static, experiments, relational, validation=None):
@@ -70,7 +74,8 @@ def build(stats, static, experiments, relational, validation=None):
 <p>源程序位于 osslab，原始数据位于 data，实验结果与图表位于 reports，课程报告位于 submission。</p></section></main><footer>开源软件基础课程项目 · more-itertools 开源项目演化与质量分析</footer>
 """
     css = """*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f3f5f7;color:#192b3e;font:16px/1.85 'Microsoft YaHei',sans-serif}header{padding:64px max(24px,calc((100vw - 1080px)/2));background:#132f42;color:white}h1{font-size:clamp(34px,5vw,56px);line-height:1.23;margin:14px 0 24px}h2{font-size:26px;line-height:1.5;margin:0 0 22px}h3{font-size:20px}.eyebrow{letter-spacing:.13em;color:#89d6d9}.lead{max-width:850px;font-size:19px;color:#d6e5e9}.meta{font-size:13px;color:#abc4ce;overflow-wrap:anywhere}nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #d9e2e8;display:flex;gap:24px;padding:13px 24px;justify-content:center;z-index:2;overflow:auto}a{color:#08778c;text-underline-offset:4px}nav a{text-decoration:none;white-space:nowrap}main{max-width:1128px;margin:auto;padding:32px 24px}section{background:white;padding:36px;margin-bottom:24px;border:1px solid #e0e7ec;border-radius:10px;scroll-margin-top:76px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;background:#e7f1f3}.metrics b{display:block;font-size:32px;color:#126578}.metrics span{font-size:13px}p,li{overflow-wrap:anywhere}code{font-family:Consolas,monospace;background:#e7f0f3;color:#174b5f;padding:2px 5px;border-radius:4px}header code{background:#244658;color:white}figure{margin:28px 0}img{max-width:100%;height:auto;display:block;border:1px solid #e4ebef}figcaption{font-size:13px;color:#647789;margin-top:8px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:22px 0}th,td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #dde6ec;white-space:pre-wrap;overflow-wrap:anywhere;min-width:110px}th{background:#eaf2f5}footer{text-align:center;padding:24px;font-size:12px;color:#617282}@media(max-width:650px){h1{font-size:30px}header{padding:36px 20px}section{padding:22px 18px}.metrics{grid-template-columns:repeat(2,1fr)}main{padding:16px 10px}nav{justify-content:flex-start;gap:20px}h2{font-size:23px}}"""
-    (ROOT / "reports" / "final_report.html").write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>more-itertools 开源项目演化与质量分析</title><style>' + css + '</style>' + body + '</html>', encoding="utf-8")
+    body = re.sub(r'(?<=[\u3400-\u9fff]) +(?=[A-Za-z0-9])|(?<=[A-Za-z0-9]) +(?=[\u3400-\u9fff])', '', body)
+    (ROOT / "reports" / "final_report.html").write_text('<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>more-itertools开源项目演化与质量分析</title><style>' + css + '</style>' + body + '</html>', encoding="utf-8")
     summary = {"generated_at": now(), "source_commit": cfg["source_commit"], "statistics": stats,
                "functional_total": tests["total"], "functional_passed": tests["passed"],
                "historical_cases": rows, "relational_demo": relational, "validation": validation}

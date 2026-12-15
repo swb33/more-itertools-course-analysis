@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import re
 from collections import Counter
 
 import matplotlib
@@ -22,6 +23,8 @@ def setup():
 
 
 def save(fig, name):
+    for text in fig.findobj(matplotlib.text.Text):
+        text.set_text(re.sub(r'(?<=[\u3400-\u9fff]) +(?=[A-Za-z0-9])|(?<=[A-Za-z0-9]) +(?=[\u3400-\u9fff])', '', text.get_text()))
     fig.tight_layout()
     fig.savefig(FIGURES / (name + ".png"), bbox_inches="tight", facecolor="white")
     fig.savefig(FIGURES / (name + ".svg"), bbox_inches="tight", facecolor="white")
