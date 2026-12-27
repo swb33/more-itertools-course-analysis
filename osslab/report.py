@@ -40,11 +40,11 @@ def build(stats, static, experiments, relational, validation=None):
     sample = stats["sample"]
     body = f"""
 <header><p class="eyebrow">开源软件基础课程项目</p><h1>more-itertools<br>开源项目演化与质量分析</h1>
-<p class="lead">我以 more-itertools 为研究对象，结合仓库历史、社区条目、源码结构和运行实验，分析迭代器工具库的开发演化与行为特点。</p>
+<p class="lead">以 more-itertools 为研究对象，结合仓库历史、社区条目、源码结构和运行实验，分析迭代器工具库的开发演化与行为特点。</p>
 <p class="meta">报告更新于 {display_time} · 源码版本记录于 config.json · Python {e(platform.python_version())}</p></header>
 <nav><a href="#basis">研究问题</a><a href="#data">数据</a><a href="#history">演化</a><a href="#source">源码</a><a href="#testing">测试</a><a href="#cases">历史修复</a><a href="#limits">结论</a></nav>
 <main><section class="metrics"><div><b>{stats['commit_count']:,}</b><span>历史提交</span></div><div><b>{stats['author_count']}</b><span>邮箱作者身份</span></div><div><b>{stats['issues']['count']} / {stats['pull_requests']['count']}</b><span>Issue / PR 样本</span></div><div><b>{tests['passed']} / {tests['total']}</b><span>行为检查通过</span></div></section>
-<section id="basis"><h2>1　研究问题与实现</h2><p>more-itertools 提供分组、窗口、预读和回溯等操作。我围绕开发活动、社区处理时间、延迟执行、缓存状态及边界条件设计研究，并实现数据采集、存储、统计、程序分析和实验验证。</p>
+<section id="basis"><h2>1　研究问题与实现</h2><p>more-itertools 提供分组、窗口、预读和回溯等操作。研究围绕开发活动、社区处理时间、延迟执行、缓存状态及边界条件展开，系统实现数据采集、存储、统计、程序分析和实验验证。</p>
 <p>项目采用 Git/subprocess 读取历史，SQLite 与 coddpiece 完成存储和查询，AST 与 sys.settrace 分析程序，unittest/coverage 验证行为，icontract/CrossHair 检查契约，matplotlib 与 lolviz 展示结果。</p></section>
 <section id="data"><h2>2　数据来源与实验设置</h2><p>Git 数据包含研究版本及其祖先提交，时间统一为 UTC。源码通过仓库内保存的 Git bundle 恢复，版本信息记录于 config.json。社区数据采集于 {e(stats['repository_snapshot_at'][:10])}，按创建时间倒序获取 {cfg['github_pages'] * cfg['github_per_page']} 条，再分离 Issue 和 PR。</p>
 {table(['内容','范围'], [['Git 历史',stats['date_start'][:10]+' 至 '+stats['date_end'][:10]], ['社区样本创建时间',str(sample['oldest_created_at'])[:10]+' 至 '+str(sample['newest_created_at'])[:10]], ['分页数量',cfg['github_pages']], ['数据库','data/analysis.sqlite'], ['数据导出','data/commits.csv、issues.csv、pull_requests.csv']])}
@@ -61,13 +61,13 @@ def build(stats, static, experiments, relational, validation=None):
 {figure('dynamic_calls','图 4-3 样例实际调用关系')}{figure('object_states','图 4-4 peekable 预读与消费时的缓存状态')}
 <p>lolviz 生成的对象引用图保存在 <a href="peekable_object.dot">peekable_object.dot</a>。</p></section>
 <section id="testing"><h2>5　测试、契约与性能</h2><p>共执行 {tests['total']} 项行为检查，通过 {tests['passed']} 项。检查覆盖空输入、严格分组、窗口步长、单元素要求、预读状态和 200 组随机性质检查。每条记录包含输入、预期值、实际值和判定结果，见 <a href="functional_tests.json">行为检查记录</a>。</p>
-<p>我在应用适配层添加 icontract 契约，并用 CrossHair 检查分组数公式及真实库调用。错误公式作为对照样本，用于观察不能整除时的向下取整错误。</p>{symbol}
+<p>应用适配层通过 icontract 描述输入条件与输出性质，CrossHair 检查分组数公式及真实库调用。错误公式作为对照样本，用于观察不能整除时的向下取整错误。</p>{symbol}
 <h3>工程测试与覆盖率</h3>{validation_html}<p><a href="coverage/index.html">工程覆盖率明细</a>与<a href="target_coverage/index.html">目标库实验覆盖率明细</a>分别保存。</p>
 {figure('benchmark','图 5-1 相同求和任务的耗时与 Python 分配峰值')}
 <p>性能实验比较逐组消费和先物化全部分组两种方式，各组合重复计时 5 次取中位数，并单独测量 Python 分配峰值。大输入下，流式消费保持较低峰值，耗时差异随输入规模变化。</p></section>
 <section id="cases"><h2>6　历史缺陷复现</h2>{historical}
 <p>PR #1322 的切片实验在修复前后均返回 [3,2,1,0]，输入消费量从 10,000 项降为 4 项。PR #1269 的零长度缓存实验在修复前丢失首个预读元素，修复后保留完整序列。</p>{figure('historical_peekable','图 6-1 历史切片修复前后的输入消费量')}
-<p>我通过 git show 取得修复前后的类定义，在相同解释器和依赖命名空间下执行。版本和输出见 <a href="historical_cases.json">历史实验记录</a>，修复补丁保存在 evidence 中。</p></section>
+<p>通过 git show 取得修复前后的类定义，在相同解释器和依赖命名空间下执行。qwerty 计数迭代器记录底层输入消费次数。版本和输出见 <a href="historical_cases.json">历史实验记录</a>，修复补丁保存在 evidence 中。</p></section>
 <section id="limits"><h2>7　结论与后续研究</h2><p>本项目将仓库演化与局部行为实验连接起来。提交统计显示开发活动的集中分布；历史案例说明，输入消费量和剩余序列与返回值同样值得检查；契约实验将分组性质转化为可执行的检查条件。</p>
 <p>研究采用单项目和最近创建条目的社区样本，关闭时长基于已关闭条目。语法决策点是 AST 层面的估计，动态实验覆盖指定输入，性能峰值统计 Python 分配。后续可扩充社区分页、补充 PR 合并时间，并对切片和缓存边界开展更多状态测试。</p></section>
 <section><h2>8　资料来源</h2><ul><li><a href="https://github.com/zhileiren/open-lecture-notes">课程讲义</a></li><li><a href="https://github.com/more-itertools/more-itertools/tree/{cfg['source_commit']}">本实验采用的 more-itertools 源码</a></li><li><a href="https://github.com/more-itertools/more-itertools/pull/1322">PR #1322</a></li><li><a href="https://github.com/more-itertools/more-itertools/pull/1269">PR #1269</a></li></ul>

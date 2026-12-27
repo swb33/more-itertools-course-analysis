@@ -17,7 +17,7 @@
         "--report_all"
       ],
       "returncode": 0,
-      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:7: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:8: info: Confirmed over all paths.\n",
+      "output": "D:\\迅雷云盘\\开源软件基础\\GitHub提交\\more-itertools-course-analysis\\osslab\\contracts.py:7: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\GitHub提交\\more-itertools-course-analysis\\osslab\\contracts.py:8: info: Confirmed over all paths.\n",
       "status": "confirmed_in_model"
     },
     {
@@ -31,7 +31,7 @@
         "--report_all"
       ],
       "returncode": 1,
-      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:24: error: false when calling wrong_chunk_count(1, 2) (which returns 0)\n",
+      "output": "D:\\迅雷云盘\\开源软件基础\\GitHub提交\\more-itertools-course-analysis\\osslab\\contracts.py:24: error: false when calling wrong_chunk_count(1, 2) (which returns 0)\n",
       "status": "counterexample"
     },
     {
@@ -45,7 +45,7 @@
         "--report_all"
       ],
       "returncode": 0,
-      "output": "D:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:15: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\more_itertools_analysis\\osslab\\contracts.py:16: info: Confirmed over all paths.\n",
+      "output": "D:\\迅雷云盘\\开源软件基础\\GitHub提交\\more-itertools-course-analysis\\osslab\\contracts.py:15: info: Confirmed over all paths.\nD:\\迅雷云盘\\开源软件基础\\GitHub提交\\more-itertools-course-analysis\\osslab\\contracts.py:16: info: Confirmed over all paths.\n",
       "status": "confirmed_in_model"
     }
   ]

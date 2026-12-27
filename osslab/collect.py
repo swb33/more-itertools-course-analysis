@@ -34,7 +34,7 @@ def collect_git(repo: Path, pin: str) -> dict:
     actual = git(repo, "rev-parse", pin).strip()
     if actual != pin:
         raise ValueError("源代码提交必须使用完整 SHA")
-    # 仅操作本项目下载的第三方副本；不触碰用户已有课堂文件。
+    # 采集前检查上游源码工作区是否干净。
     if git(repo, "status", "--porcelain").strip():
         raise ValueError("上游副本有改动，请保留改动并提供一个干净副本")
     if git(repo, "rev-parse", "HEAD").strip() != pin:

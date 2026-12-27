@@ -2,7 +2,7 @@
   {
     "length": 1000,
     "mode": "streaming",
-    "median_seconds": 2.5399960577487946e-05,
+    "median_seconds": 3.2099997042678297e-05,
     "peak_python_bytes": 11888,
     "repeats": 5,
     "answer": 499500
@@ -10,7 +10,7 @@
   {
     "length": 1000,
     "mode": "materialized",
-    "median_seconds": 2.3800006601959467e-05,
+    "median_seconds": 2.970000059576705e-05,
     "peak_python_bytes": 33288,
     "repeats": 5,
     "answer": 499500
@@ -18,7 +18,7 @@
   {
     "length": 10000,
     "mode": "streaming",
-    "median_seconds": 0.00021029997151345015,
+    "median_seconds": 0.00027349999436410144,
     "peak_python_bytes": 11600,
     "repeats": 5,
     "answer": 49995000
@@ -26,7 +26,7 @@
   {
     "length": 10000,
     "mode": "materialized",
-    "median_seconds": 0.00019779999274760485,
+    "median_seconds": 0.0002762000003713183,
     "peak_python_bytes": 397904,
     "repeats": 5,
     "answer": 49995000
@@ -34,7 +34,7 @@
   {
     "length": 100000,
     "mode": "streaming",
-    "median_seconds": 0.002029299968853593,
+    "median_seconds": 0.002900499996030703,
     "peak_python_bytes": 11636,
     "repeats": 5,
     "answer": 4999950000
@@ -42,7 +42,7 @@
   {
     "length": 100000,
     "mode": "materialized",
-    "median_seconds": 0.002405300037935376,
+    "median_seconds": 0.0031696000005467795,
     "peak_python_bytes": 4043472,
     "repeats": 5,
     "answer": 4999950000

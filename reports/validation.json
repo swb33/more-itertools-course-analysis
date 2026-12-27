@@ -2,8 +2,8 @@
   "project_tests_exit_code": 0,
   "project_test_count": 28,
   "target_tests_exit_code": 0,
-  "project_line_coverage_percent": 76.45,
-  "project_branch_coverage_percent": 64.89,
+  "project_line_coverage_percent": 76.6,
+  "project_branch_coverage_percent": 65.26,
   "target_line_coverage_percent": 18.76,
   "target_branch_coverage_percent": 4.64
 }

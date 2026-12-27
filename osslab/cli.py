@@ -23,7 +23,7 @@ def ensure_source():
 
 
 def validate() -> dict:
-    """覆盖率与测试用例结果都保留真实命令输出，不设置虚构百分比。"""
+    """运行两套测试，并从coverage结果中读取行覆盖率和分支覆盖率。"""
     reports = ROOT / "reports"
     commands = [
         ("project_tests", [sys.executable, "-m", "coverage", "run", "--append", "--branch", "--source=osslab",

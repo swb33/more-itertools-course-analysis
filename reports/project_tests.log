@@ -28,6 +28,6 @@ test_reference_window_is_independent_and_matches_cases (test_analysis.TargetAndC
 test_reference_window_rejects_invalid_sizes (test_analysis.TargetAndContractsTests.test_reference_window_rejects_invalid_sizes) ... ok
 
 ----------------------------------------------------------------------
-Ran 28 tests in 0.144s
+Ran 28 tests in 0.137s
 
 OK

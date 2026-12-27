@@ -3,6 +3,7 @@ import ast
 import contextlib
 import io
 import os
+import re
 from pathlib import Path
 
 import nbformat as nbf
@@ -52,7 +53,7 @@ for case in cases:
     print("修复前:", case["before"])
     print("修复后:", case["after"])
     print("复现:", case["reproduced"])'''),
-        nbf.v4.new_markdown_cell("## 6 契约与错误反例\n\n我设置 wrong_chunk_count 作为错误公式对照：向下取整会在不能整除时漏掉最后一组。CrossHair 输出保存在 reports/symbolic_results.json。"),
+        nbf.v4.new_markdown_cell("## 6 契约与错误反例\n\nwrong_chunk_count 函数作为错误公式对照。向下取整会在不能整除时漏掉最后一组，CrossHair 输出保存在 reports/symbolic_results.json。"),
         nbf.v4.new_code_cell('''from osslab.contracts import chunk_count, wrong_chunk_count, checked_chunked
 print("正确分组数:", chunk_count(3,2))
 print("真实库适配:", checked_chunked([1,2,3],2))
@@ -70,6 +71,7 @@ print("完整报告:", root / "reports/final_report.html")''')]
     count = 0
     for cell in notebook.cells:
         if cell.cell_type != "code":
+            cell.source = re.sub(r"(?<=[\u3400-\u9fff]) +(?=[A-Za-z0-9])|(?<=[A-Za-z0-9]) +(?=[\u3400-\u9fff])", "", cell.source)
             continue
         count += 1
         tree = ast.parse(cell.source)

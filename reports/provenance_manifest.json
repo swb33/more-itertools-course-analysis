@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:42:09.427832+00:00",
+  "generated_at": "2026-12-27T15:20:22.630253+00:00",
   "files": [
     {
       "path": "data/raw/community.json",
@@ -42,51 +42,6 @@
       "bytes": 8103
     },
     {
-      "path": "evidence/2020_dism.txt",
-      "sha256": "5f9b49d70021da08232be06a971112bd0fde2f0099dbb46be655c83f2af1f324",
-      "bytes": 1099
-    },
-    {
-      "path": "evidence/2020_tender.txt",
-      "sha256": "2e2cef2fd052d4b4c5209cb93d369ffd45f808c4b613cb479be97f98b5ff21d7",
-      "bytes": 314
-    },
-    {
-      "path": "evidence/2022_topics.txt",
-      "sha256": "d0088a3fb85bc8c79d59b7cfcbc02c8234b01df76b579c486367fc2466be5147",
-      "bytes": 1408
-    },
-    {
-      "path": "evidence/2024_holidays.txt",
-      "sha256": "d5c26a9dd4abae8af7ea1cba2f029cf97e27262fe62080599c4d4462b5baab39",
-      "bytes": 773
-    },
-    {
-      "path": "evidence/2024_pytest.txt",
-      "sha256": "7ddb9a8e228200ea3079ee1d2151ebdccbea8699aeeb1a00af3b8b69b9800b6d",
-      "bytes": 3508
-    },
-    {
-      "path": "evidence/2025_flask.txt",
-      "sha256": "a4fc00c6b821a662e9f5015a0a24ebc937f940f86cad37fe459fdb36ceac3763",
-      "bytes": 6296
-    },
-    {
-      "path": "evidence/2025_requests.txt",
-      "sha256": "18e16d77988fc429a1315d2044aab70f2874d6a253361dd26e07009694a8aaee",
-      "bytes": 12154
-    },
-    {
-      "path": "evidence/2025_rocketmq.txt",
-      "sha256": "ea8f94a23b280cd51a1ad0896f1312734a67d1a515149abf920d363d7da2fa43",
-      "bytes": 4353
-    },
-    {
-      "path": "evidence/course_outline.txt",
-      "sha256": "0b10162046bc57474a0146dec878a88ff9ae737de715455507259a3f5db3ba2b",
-      "bytes": 4613
-    },
-    {
       "path": "evidence/pr_1269.patch",
       "sha256": "75828766abdb64978ac6f98eacb051bb478295600e98fc949b704c8f6121e03f",
       "bytes": 1582
@@ -95,11 +50,6 @@
       "path": "evidence/pr_1322.patch",
       "sha256": "3b38315a3fd28cdf7718b13056ea14d752b85f141e23a00ab48cc58d4d9278c6",
       "bytes": 2866
-    },
-    {
-      "path": "evidence/sources.json",
-      "sha256": "5641f15d98115c17048c5c0a905110d88c1c3493845844fdd0aa0b3480b67669",
-      "bytes": 1397
     },
     {
       "path": "vendor/lolviz-LICENSE.txt",

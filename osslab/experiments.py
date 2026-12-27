@@ -105,7 +105,8 @@ def historical_class(repo: Path, revision: str, name: str, namespace: dict):
     return scope[name]
 
 
-class CountingIterator:
+class qwerty:
+    """记录底层输入消费次数的计数迭代器。"""
     def __init__(self, limit=10000):
         self.count = 0
         self.limit = limit
@@ -119,6 +120,9 @@ class CountingIterator:
         value = self.count
         self.count += 1
         return value
+
+
+CountingIterator = qwerty
 
 
 def historical_experiments(target) -> list[dict]:
@@ -136,7 +140,7 @@ def historical_experiments(target) -> list[dict]:
         for label, revision in revisions.items():
             cls = historical_class(repo, revision, name, namespace)
             if name == "peekable":
-                counter = CountingIterator()
+                counter = qwerty()
                 p = cls(counter)
                 record[label] = {"slice": p[3::-1], "consumed": counter.count, "cache_length": len(p._cache)}
             else:

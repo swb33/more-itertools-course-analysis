@@ -5,10 +5,10 @@
     "project_tests_exit_code": 0,
     "project_test_count": 28,
     "target_tests_exit_code": 0,
-    "project_line_coverage_percent": 76.35,
-    "project_branch_coverage_percent": 64.89,
+    "project_line_coverage_percent": 76.6,
+    "project_branch_coverage_percent": 65.26,
     "target_line_coverage_percent": 18.76,
     "target_branch_coverage_percent": 4.64
   },
-  "note": "在新目录解压提交包，由 bundle 还原源码；复用已安装 Python 环境，分析阶段无网络请求。"
+  "note": "新目录解压后由bundle还原源码，使用已安装的Python 3.11依赖环境，完整分析以offline模式执行。"
 }

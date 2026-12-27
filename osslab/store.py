@@ -27,7 +27,7 @@ def store(dataset: dict) -> Path:
           updated_at TEXT, closed_at TEXT, html_url TEXT, comments INTEGER,
           author TEXT, labels TEXT);
         """)
-        # 数据库中的重建只影响生成的分析表，不删除文件或目录。
+        # 清空派生分析表，再按当前数据快照重建。
         for table in ("commits", "issues", "pull_requests"):
             conn.execute(f"DELETE FROM {table}")
         conn.executemany("INSERT INTO commits VALUES (?,?,?,?,?,?,?)", [
@@ -45,7 +45,7 @@ def store(dataset: dict) -> Path:
 
 
 def relational_demo(path: Path) -> dict:
-    """今年课前安装的 coddpiece：在同一提交表上验证关系代数与 SQL 等价。"""
+    """使用coddpiece验证同一提交样本的关系代数查询与SQL查询结果。"""
     from coddpiece import Engine
     with sqlite3.connect(path) as conn:
         rows = conn.execute("SELECT sha, author, committed_at FROM commits ORDER BY sha LIMIT 30").fetchall()
