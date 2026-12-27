@@ -21,13 +21,11 @@
 - 复现上游历史修复[PR #1322](https://github.com/more-itertools/more-itertools/pull/1322)与[PR #1269](https://github.com/more-itertools/more-itertools/pull/1269)，分别展示切片过度消费输入和零长度缓存下预读丢失元素的问题。
 - 在100,000个元素的分组求和实验中，流式方案的Python分配峰值约为**11.36 KiB**，整体物化方案约为**3,948.70 KiB**。
 
-完整分析与实验设置见课程报告。
+完整分析与实验设置见HTML分析结果和研究过程Notebook。大作业报告另行提交电子版和纸质版。
 
-## 报告与实验资料
+## 分析结果与实验资料
 
-- [课程报告（PDF）](submission/more-itertools开源项目演化与质量分析-课程报告.pdf)
-- [课程报告（Word）](submission/more-itertools开源项目演化与质量分析-课程报告.docx)
-- [HTML分析报告](reports/final_report.html)（下载后用浏览器打开）
+- [HTML分析结果](reports/final_report.html)（下载后用浏览器打开）
 - [研究过程Notebook](notebooks/研究过程.ipynb)
 - [统计与实验摘要](reports/summary.json)
 - [工程覆盖率数据](reports/coverage/coverage.json)与[目标库覆盖率数据](reports/target_coverage/coverage.json)
@@ -82,7 +80,6 @@ osslab/
   cli.py              分析流程入口
 data/                 原始缓存、SQLite 和 CSV
 reports/              分析结果、图表、日志与覆盖率报告
-submission/           课程报告
 notebooks/            研究过程 Notebook
 tests/                工程测试
 upstream/             目标源码 Git bundle 与许可证

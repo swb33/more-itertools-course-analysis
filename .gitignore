@@ -5,6 +5,7 @@ __pycache__/
 upstream/
 tests/_runs/
 .browsers/
+submission/
 
 !upstream/
 upstream/*
