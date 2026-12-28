@@ -62,7 +62,7 @@ def build(stats, static, experiments, relational, validation=None):
 <p>lolviz 生成的对象引用图保存在 <a href="peekable_object.dot">peekable_object.dot</a>。</p></section>
 <section id="testing"><h2>5　测试、契约与性能</h2><p>共执行 {tests['total']} 项行为检查，通过 {tests['passed']} 项。检查覆盖空输入、严格分组、窗口步长、单元素要求、预读状态和 200 组随机性质检查。每条记录包含输入、预期值、实际值和判定结果，见 <a href="functional_tests.json">行为检查记录</a>。</p>
 <p>应用适配层通过 icontract 描述输入条件与输出性质，CrossHair 检查分组数公式及真实库调用。错误公式作为对照样本，用于观察不能整除时的向下取整错误。</p>{symbol}
-<h3>工程测试与覆盖率</h3>{validation_html}<p><a href="coverage/index.html">工程覆盖率明细</a>与<a href="target_coverage/index.html">目标库实验覆盖率明细</a>分别保存。</p>
+<h3>工程测试与覆盖率</h3>{validation_html}<p><a href="coverage/coverage.json">工程覆盖率数据</a>与<a href="target_coverage/coverage.json">目标库实验覆盖率数据</a>分别保存。</p>
 {figure('benchmark','图 5-1 相同求和任务的耗时与 Python 分配峰值')}
 <p>性能实验比较逐组消费和先物化全部分组两种方式，各组合重复计时 5 次取中位数，并单独测量 Python 分配峰值。大输入下，流式消费保持较低峰值，耗时差异随输入规模变化。</p></section>
 <section id="cases"><h2>6　历史缺陷复现</h2>{historical}

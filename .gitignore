@@ -15,3 +15,11 @@ upstream/*
 .env.*
 *.pem
 *.key
+reports/coverage/*
+!reports/coverage/coverage.json
+reports/target_coverage/*
+!reports/target_coverage/coverage.json
+reports/figures/*.svg
+reports/report_desktop.png
+reports/report_mobile.png
+reports/report_case.png

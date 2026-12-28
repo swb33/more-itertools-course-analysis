@@ -79,7 +79,7 @@ osslab/
   report.py           HTML 报告生成
   cli.py              分析流程入口
 data/                 原始缓存、SQLite 和 CSV
-reports/              分析结果、图表、日志与覆盖率报告
+reports/              分析结果、图表、日志与覆盖率数据
 notebooks/            研究过程 Notebook
 tests/                工程测试
 upstream/             目标源码 Git bundle 与许可证
